@@ -573,6 +573,10 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
             <input type="text" id="inputEmpresa" class="form-input" placeholder="Ex.: Nexus Tech" required>
           </div>
           <div class="form-group">
+            <label for="inputSiteInstagram">Site ou @ do Instagram</label>
+            <input type="text" id="inputSiteInstagram" class="form-input" placeholder="https://suaempresa.com.br ou @suaempresa" autocomplete="url">
+          </div>
+          <div class="form-group">
             <label for="inputEmail">Seu melhor e-mail de trabalho <span style="color: #00E5A0;">*</span></label>
             <input type="email" id="inputEmail" class="form-input" placeholder="lucas@nexustech.com.br" required autocomplete="email">
           </div>
@@ -1014,6 +1018,7 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
         nome: '',
         empresa: '',
         email: '',
+        siteInstagram: '',
         whats: ''
       },
       need: '',
@@ -1083,6 +1088,7 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
         const nome = document.getElementById('inputNome').value.trim();
         const empresa = document.getElementById('inputEmpresa').value.trim();
         const email = document.getElementById('inputEmail').value.trim();
+        const siteInstagram = document.getElementById('inputSiteInstagram').value.trim();
         const whats = document.getElementById('inputWhats').value.trim();
 
         // Validação leve de email
@@ -1105,7 +1111,7 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
         const consent = document.getElementById('inputLgpd');
         if (!consent.reportValidity()) return;
 
-        state.contact = { nome, empresa, email, whats, lgpd: consent.checked };
+        state.contact = { nome, empresa, email, whats, siteInstagram, lgpd: consent.checked };
         if (await sendLeadToBackend('parcial', event.currentTarget)) goToStep(2);
       });
 
@@ -1386,6 +1392,7 @@ _Olá time EngineCore! Concluí o diagnóstico interativo e gostaria de conversa
           email: state.contact.email,
           whatsapp: state.contact.whats || '',
           empresa: state.contact.empresa,
+          site_ou_instagram: state.contact.siteInstagram,
           origem: 'EngineCore',
           status,
           utm_source: utm.utm_source || 'enginecore',
@@ -1404,6 +1411,9 @@ _Olá time EngineCore! Concluí o diagnóstico interativo e gostaria de conversa
             ' | prontidao: ' + diagnostic.readinessLevel,
           lgpd: state.contact.lgpd
         };
+        if (payload.site_ou_instagram) {
+          payload.observacao += ' | Site/Instagram: ' + payload.site_ou_instagram;
+        }
         const response = await fetch(WORKER_URL, {
           method: 'POST',
           headers: {'Content-Type': 'application/json'},
@@ -1430,6 +1440,8 @@ _Olá time EngineCore! Concluí o diagnóstico interativo e gostaria de conversa
     }
 
     function restartWizard() {
+      document.getElementById('inputSiteInstagram').value = '';
+      state.contact.siteInstagram = '';
       document.getElementById('inputLgpd').checked = false;
       // Limpa dados selecionados
       state.need = '';
