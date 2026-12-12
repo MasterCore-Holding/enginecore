@@ -15,8 +15,8 @@ Documentação técnica e de operação da EngineCore.
 - Especificações de integração (formulários, CRM, WhatsApp).
 - Registros de decisão técnica.
 
-O que **não** mora aqui: norma de governança do grupo (vive no Núcleo Universal e
-nas emendas, no repositório `landing`), e conteúdo de cliente.
+Para as regras de governança, consulte `DECISIONS.md` no repositório de governança do grupo.
+Conteúdo de cliente fica fora desta pasta.
 
 ---
 *Córtex (Control Plane) — 27/10/2026.*
