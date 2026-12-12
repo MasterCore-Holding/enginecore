@@ -9,4 +9,4 @@
 - **Runbook**: MC-LANDING-ALIGN-01 (Adapta → Córtex, adendo de correção do executor: Córtex/Maestro executa via rota programática; bump Minor.Patch antes do deploy).
 - **Evidência de runtime**: publicada após deploy do Pages (STATUS no _RETORNO da pasta-ponte Drive).
 
-*Emissor: Lúcio (CEO, runbook PUR v1.0 ditado em 15/10/2026) · Executor: Córtex (Control Plane) — 15/10/2026.*
+*Emissor: CEO (runbook PUR v1.0 ditado em 15/10/2026) · Executor: Córtex (Control Plane) — 15/10/2026.*
