@@ -414,19 +414,6 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
       background: rgba(255, 255, 255, 0.04);
     }
 
-    .btn-action-whatsapp {
-      background: #25D366;
-      color: #05260F;
-      font-weight: 700;
-      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.35);
-    }
-
-    .btn-action-whatsapp:hover {
-      background: #2BF074;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 28px rgba(37, 211, 102, 0.5);
-    }
-
     /* Result specifics */
     .result-badge {
       display: inline-flex;
@@ -593,11 +580,18 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
             <label for="inputWhats">WhatsApp corporativo <span style="color: #9CA3AF; font-weight: 400; font-size: 0.8rem;">(recomendado para envio do relatório)</span></label>
             <input type="tel" id="inputWhats" class="form-input" placeholder="(11) 99999-9999" autocomplete="tel">
           </div>
+          <label style="font-size: 0.9rem; line-height: 1.5;">
+            <input type="checkbox" id="inputLgpd" required style="accent-color: #00E5A0;">
+            Autorizo a EngineCore a usar meus dados para elaborar o diagnóstico e entrar em contato comigo sobre ele, conforme a LGPD. <span style="color: #00E5A0;">*</span>
+          </label>
           <div id="step1Error" style="display: none; color: #F87171; font-size: 0.85rem; font-weight: 500;">
             ⚠️ Por favor, preencha os campos obrigatórios (Nome, Empresa e E-mail válido).
           </div>
         </form>
 
+        <div class="send-error" role="alert" hidden style="color: #F87171; font-size: 0.85rem; margin-top: 0.8rem;">
+          Não foi possível confirmar o envio. Seus dados continuam nesta página.
+        </div>
         <div style="display: flex; justify-content: flex-end; margin-top: 2rem;">
           <button type="button" class="btn-action btn-action-primary" id="btnNext1">
             <span>Continuar</span>
@@ -850,6 +844,9 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
           ⚠️ Por favor, selecione tanto o prazo quanto a faixa de investimento.
         </div>
 
+        <div class="send-error" role="alert" hidden style="color: #F87171; font-size: 0.85rem; margin-top: 0.8rem;">
+          Não foi possível confirmar o envio. Seus dados continuam nesta página.
+        </div>
         <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 2rem;">
           <button type="button" class="btn-action btn-action-outline" id="btnBack5">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
@@ -961,17 +958,10 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
 
         <!-- Ações & CTAs Finais -->
         <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-          <a id="btnWhatsappCTA" href="#" target="_blank" rel="noopener noreferrer" class="btn-action btn-action-whatsapp" style="font-size: 1.05rem; padding: 1rem 1.4rem;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
-            </svg>
-            <span>Quero falar com a EngineCore no WhatsApp</span>
-          </a>
-
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem;">
             <a id="btnEmailCTA" href="#" class="btn-action btn-action-secondary" style="font-size: 0.88rem;">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-              <span>Receber diagnóstico por e-mail</span>
+              <span>contato@enginecore.app</span>
             </a>
 
             <button type="button" id="btnRestart" class="btn-action btn-action-outline" style="font-size: 0.88rem;">
@@ -1013,8 +1003,7 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
   <!-- Script da Aplicação -->
   <script>
     // Configurações do time EngineCore
-    // WhatsApp provisório da EngineCore (CEO Lucio) até YCloud destravar
-    const WHATSAPP_NUMBER = '5511955031020';
+    const WORKER_URL = 'https://mastercore-qualificacao-webhook.mastercore-group.workers.dev';
     const CONTACT_EMAIL = 'contato@enginecore.app';
 
     // Estado do Wizard
@@ -1090,7 +1079,7 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     // Configura fluxo de navegação entre as telas
     function setupNavigation() {
       // Step 1 -> 2
-      document.getElementById('btnNext1').addEventListener('click', () => {
+      document.getElementById('btnNext1').addEventListener('click', async (event) => {
         const nome = document.getElementById('inputNome').value.trim();
         const empresa = document.getElementById('inputEmpresa').value.trim();
         const email = document.getElementById('inputEmail').value.trim();
@@ -1113,8 +1102,11 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
         document.getElementById('inputEmpresa').classList.remove('invalid');
         document.getElementById('inputEmail').classList.remove('invalid');
 
-        state.contact = { nome, empresa, email, whats };
-        goToStep(2);
+        const consent = document.getElementById('inputLgpd');
+        if (!consent.reportValidity()) return;
+
+        state.contact = { nome, empresa, email, whats, lgpd: consent.checked };
+        if (await sendLeadToBackend('parcial', event.currentTarget)) goToStep(2);
       });
 
       // Step 2
@@ -1149,12 +1141,15 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
 
       // Step 5
       document.getElementById('btnBack5').addEventListener('click', () => goToStep(4));
-      document.getElementById('btnFinish').addEventListener('click', () => {
+      document.getElementById('btnFinish').addEventListener('click', async (event) => {
         if (!state.timeline || !state.budget) {
           document.getElementById('step5Error').style.display = 'block';
           return;
         }
-        generateDiagnostic();
+        const diagnostic = generateDiagnostic();
+        if (await sendLeadToBackend('completo', event.currentTarget, diagnostic)) {
+          showDiagnostic();
+        }
       });
 
       // Restart
@@ -1186,8 +1181,7 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     }
 
     // Geração do Diagnóstico de Crescimento
-    function generateDiagnostic() {
-      sendLeadToBackend();
+    function showDiagnostic() {
       // 1. Esconde as etapas e hero/progresso
       for (let i = 1; i <= 5; i++) {
         const el = document.getElementById(`step${i}`);
@@ -1200,6 +1194,9 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
       // Scroll ao topo do resultado
       window.scrollTo({ top: 50, behavior: 'smooth' });
 
+    }
+
+    function generateDiagnostic() {
       // Dados de cabeçalho
       document.getElementById('resLeadName').innerText = state.contact.nome || 'Líder';
       document.getElementById('resCompanyName').innerText = state.contact.empresa || 'Sua Empresa';
@@ -1343,10 +1340,6 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
         </div>
       `).join('');
 
-      // 6. Montagem dos links de CTA (WhatsApp e E-mail)
-      const cleanPhone = (state.contact.whats || '').replace(/\D/g, '');
-      const whatsTarget = (WHATSAPP_NUMBER || '55').replace(/\D/g, '');
-
       const summaryText = 
 `*DIAGNÓSTICO DE CRESCIMENTO — ENGINECORE*
 ---------------------------------------
@@ -1368,21 +1361,23 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
 ---------------------------------------
 _Olá time EngineCore! Concluí o diagnóstico interativo e gostaria de conversar sobre a proposta para minha empresa._`;
 
-      const encodedMsg = encodeURIComponent(summaryText);
-      const whatsappUrl = `https://wa.me/${whatsTarget}?text=${encodedMsg}`;
-      document.getElementById('btnWhatsappCTA').setAttribute('href', whatsappUrl);
-
       const emailSubject = encodeURIComponent(`Diagnóstico de Crescimento - EngineCore [${state.contact.empresa}]`);
       const emailBody = encodeURIComponent(summaryText);
       const mailtoUrl = `mailto:${CONTACT_EMAIL}?subject=${emailSubject}&body=${emailBody}`;
       document.getElementById('btnEmailCTA').setAttribute('href', mailtoUrl);
+      return { modelTitle, readinessLevel };
     }
 
-    // ===== Gravação do lead completo (submit principal) — motor padrão MasterCore =====
-    var leadSent = false;
-    function sendLeadToBackend() {
-      if (leadSent) return;
-      leadSent = true;
+    async function sendLeadToBackend(status, button, diagnostic) {
+      const step = button.closest('section');
+      const error = step.querySelector('.send-error');
+      const label = button.querySelector('span');
+      const original = label.dataset.original || label.textContent;
+      label.dataset.original = original;
+      error.hidden = true;
+      step.inert = true;
+      button.disabled = true;
+      label.textContent = 'Enviando…';
       try {
         var utm = {}; try { utm = JSON.parse(localStorage.getItem('ec_discovery_utm')||'{}'); } catch(e) {}
         var refCode = ''; try { refCode = localStorage.getItem('ec_discovery_ref') || ''; } catch(e) {}
@@ -1390,37 +1385,52 @@ _Olá time EngineCore! Concluí o diagnóstico interativo e gostaria de conversa
           nome: state.contact.nome,
           email: state.contact.email,
           whatsapp: state.contact.whats || '',
-          origem: 'EngineCore — Diagnóstico de Crescimento',
+          empresa: state.contact.empresa,
+          origem: 'EngineCore',
+          status,
           utm_source: utm.utm_source || 'enginecore',
           utm_medium: utm.utm_medium || 'social',
           utm_campaign: utm.utm_campaign || 'lancamento_enginecore',
           ref_code: refCode || undefined,
-          observacao: 'JORNADA ENGINECORE COMPLETA' +
+          observacao: status === 'parcial' ? 'JORNADA ENGINECORE PARCIAL' :
+            'JORNADA ENGINECORE COMPLETA' +
             ' | empresa: ' + (state.contact.empresa || '') +
             ' | necessidade: ' + state.need +
             ' | fase: ' + state.stage +
             ' | modeloPreferencia: ' + state.model +
             ' | prazo: ' + state.timeline +
             ' | investimento: ' + state.budget +
-            ' | diagnosticoGerado: ' + (document.getElementById('resModelTitle') ? document.getElementById('resModelTitle').innerText : '') +
-            ' | prontidao: ' + (document.getElementById('resReadinessBadge') ? document.getElementById('resReadinessBadge').innerText : ''),
-          lgpd: true
+            ' | diagnosticoGerado: ' + diagnostic.modelTitle +
+            ' | prontidao: ' + diagnostic.readinessLevel,
+          lgpd: state.contact.lgpd
         };
-        fetch('https://pepti-core-plus.base44.app/api/functions/registrarLeadAppsScript', {
+        const response = await fetch(WORKER_URL, {
           method: 'POST',
           headers: {'Content-Type': 'application/json'},
-          body: JSON.stringify(payload)
-        }).catch(function(){});
-        // MC-EC-WORKSPACE-001 F4 - espelho EngineCore (grava nos 2 por 24h; corte definitivo apos estavel)
-        fetch('https://engine-core-c8b3a3a2.base44.app/api/functions/registrarLeadAppsScript', {
-          method: 'POST',
-          headers: {'Content-Type': 'application/json'},
-          body: JSON.stringify(payload)
-        }).catch(function(){});
-      } catch(e) {}
+          body: JSON.stringify(payload),
+          signal: AbortSignal.timeout(15000)
+        });
+        if (!response.ok) throw new Error('Falha no envio');
+        if (response.headers.get('content-type')?.includes('application/json')) {
+          const result = await response.json();
+          if (result?.ok === false || result?.success === false || result?.error) {
+            throw new Error('Envio recusado');
+          }
+        }
+        label.textContent = original;
+        return true;
+      } catch {
+        error.hidden = false;
+        label.textContent = 'Tentar novamente';
+        return false;
+      } finally {
+        step.inert = false;
+        button.disabled = false;
+      }
     }
 
     function restartWizard() {
+      document.getElementById('inputLgpd').checked = false;
       // Limpa dados selecionados
       state.need = '';
       state.stage = '';
