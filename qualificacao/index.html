@@ -889,10 +889,10 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
               <span>Diagnóstico Concluído</span>
             </div>
             <h2 id="resultHeading" style="font-size: clamp(1.5rem, 3.5vw, 1.85rem); font-weight: 700; color: #FFFFFF;">
-              Seu Diagnóstico de Crescimento
+              Recebemos seus dados! <span style="display: block; margin-top: 0.5rem; font-size: 1rem; font-weight: 500; line-height: 1.5;">Já estamos analisando seu negócio e voltamos em breve com seu diagnóstico gratuito e a proposta de piloto de 30 dias.</span>
             </h2>
             <p id="resSubtitle" style="color: #9CA3AF; font-size: 0.95rem; margin-top: 0.25rem;">
-              Preparado exclusivamente para <span id="resLeadName" style="color: #FFFFFF; font-weight: 600;"></span> (<span id="resCompanyName" style="color: #FFFFFF; font-weight: 600;"></span>).
+              Diagnóstico para <span id="resLeadName" style="color: #FFFFFF; font-weight: 600;"></span> (<span id="resCompanyName" style="color: #FFFFFF; font-weight: 600;"></span>).
             </p>
           </div>
 
@@ -964,34 +964,9 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
           </div>
         </div>
 
-        <!-- Microcopy Garantia de Tranquilidade -->
-        <div style="background: rgba(255, 255, 255, 0.03); border: 1px dashed rgba(255, 255, 255, 0.15); border-radius: 12px; padding: 0.9rem 1.1rem; margin-bottom: 2rem;">
-          <p style="font-size: 0.82rem; color: #9CA3AF; margin: 0; line-height: 1.5;">
-            🔒 <strong>Sem assédio comercial:</strong> Seu diagnóstico vai direto para a liderança técnica da EngineCore. Ninguém vai te perseguir — o próximo contato é uma proposta 100% objetiva com o passo certo para a sua fase.
-          </p>
+        <div style="text-align: center;">
+          <a href="/" style="color: #9CA3AF; font-size: 0.88rem;">Voltar para enginecore.app</a>
         </div>
-
-        <!-- Ações & CTAs Finais -->
-        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
-          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem;">
-            <a id="btnEmailCTA" href="#" class="btn-action btn-action-secondary" style="font-size: 0.88rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-              <span>contato@enginecore.app</span>
-            </a>
-
-            <button type="button" id="btnRestart" class="btn-action btn-action-outline" style="font-size: 0.88rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
-              <span>Refazer o diagnóstico</span>
-            </button>
-          </div>
-
-          <div style="text-align: center; margin-top: 0.75rem;">
-            <a href="/" style="color: #6B7280; font-size: 0.82rem; text-decoration: none; transition: color 0.2s ease;">
-              ← Voltar ao site principal (enginecore.app)
-            </a>
-          </div>
-        </div>
-
       </section>
 
     </div>
@@ -1019,7 +994,6 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
   <script>
     // Configurações do time EngineCore
     const WORKER_URL = 'https://mastercore-qualificacao-webhook.mastercore-group.workers.dev';
-    const CONTACT_EMAIL = 'contato@enginecore.app';
 
     // Estado do Wizard
     const state = {
@@ -1168,9 +1142,6 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
           showDiagnostic();
         }
       });
-
-      // Restart
-      document.getElementById('btnRestart').addEventListener('click', restartWizard);
     }
 
     function goToStep(stepNum) {
@@ -1357,31 +1328,6 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
         </div>
       `).join('');
 
-      const summaryText = 
-`*DIAGNÓSTICO DE CRESCIMENTO — ENGINECORE*
----------------------------------------
-• *Nome:* ${state.contact.nome}
-• *Empresa:* ${state.contact.empresa}
-• *E-mail:* ${state.contact.email}
-• *WhatsApp:* ${state.contact.whats || 'Não informado'}
----------------------------------------
-• *Necessidade Principal:* ${state.need}
-• *Fase Atual:* ${state.stage}
-• *Modelo de Preferência:* ${state.model}
-• *Prazo Estimado:* ${state.timeline}
-• *Faixa de Investimento:* ${state.budget}
----------------------------------------
-• *Diagnóstico Recomendado:* ${modelTitle}
-• *Perfil Identificado:* ${profileTitle}
-• *Nível de Prontidão:* ${readinessLevel}
-• *Caminho em 30 Dias:* ${roadmapText}
----------------------------------------
-_Olá time EngineCore! Concluí o diagnóstico interativo e gostaria de conversar sobre a proposta para minha empresa._`;
-
-      const emailSubject = encodeURIComponent(`Diagnóstico de Crescimento - EngineCore [${state.contact.empresa}]`);
-      const emailBody = encodeURIComponent(summaryText);
-      const mailtoUrl = `mailto:${CONTACT_EMAIL}?subject=${emailSubject}&body=${emailBody}`;
-      document.getElementById('btnEmailCTA').setAttribute('href', mailtoUrl);
       return { modelTitle, readinessLevel };
     }
 
@@ -1448,23 +1394,6 @@ _Olá time EngineCore! Concluí o diagnóstico interativo e gostaria de conversa
         step.inert = false;
         button.disabled = false;
       }
-    }
-
-    function restartWizard() {
-      document.getElementById('inputSiteInstagram').value = '';
-      state.contact.siteInstagram = '';
-      document.getElementById('inputLgpd').checked = false;
-      // Limpa dados selecionados
-      state.need = '';
-      state.stage = '';
-      state.model = '';
-      state.timeline = '';
-      state.budget = '';
-
-      // Desmarca pills
-      document.querySelectorAll('.option-pill').forEach(pill => pill.classList.remove('selected'));
-
-      goToStep(1);
     }
   </script>
 <script>
