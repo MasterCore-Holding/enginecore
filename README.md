@@ -15,9 +15,7 @@ supervisiona nos gates, e todo relatório separa o que foi **proposto** do que f
 | Top | Skin in the game — fee mínimo + verba de mídia + fatia do crescimento | Fee base + performance |
 | Fundador | 3 a 5 primeiros clientes — fee reduzido, case público com métricas reais | Fee reduzido + upside |
 
-Piso garantido: nenhum projeto fecha abaixo do piso. O fee de discovery (R$ 1.000)
-é cobrado à frente e 100% creditado no fechamento — se não fechar, o cliente fica
-com o diagnóstico de valor.
+Piso garantido: nenhum projeto fecha abaixo do piso. Diagnóstico gratuito + piloto de 30 dias.
 
 ## Regra de relatório — Proposto ≠ Aplicado
 
