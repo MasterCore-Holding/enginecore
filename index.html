@@ -1,1477 +1,306 @@
-<!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Agência de Growth e Performance | EngineCore</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
-  <meta name="description" content="Agência de performance, design e automação de funil com relatório semanal auditável: o que foi proposto e o que foi aplicado. Peça o diagnóstico.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EngineCore | Agência autônoma de marketing operada por IA</title>
+  <meta name="description" content="Os agentes da EngineCore pesquisam o público, criam as peças e só publicam com sua aprovação. Veja a campanha da PeptiCore e peça um diagnóstico gratuito.">
   <link rel="canonical" href="https://enginecore.app/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b0d0d">
+  <link rel="icon" type="image/svg+xml" href="/assets/enginecore-simbolo.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="EngineCore">
-  <meta property="og:title" content="Agência de Growth e Performance | EngineCore">
-  <meta property="og:description" content="Agência de performance, design e automação de funil com relatório semanal auditável: o que foi proposto e o que foi aplicado. Peça o diagnóstico.">
+  <meta property="og:title" content="EngineCore | Agência autônoma de marketing operada por IA">
+  <meta property="og:description" content="Sua campanha foi ao ar. O que vale repetir? Veja como uma ideia virou duas peças em cinco canais, com aprovação humana.">
   <meta property="og:url" content="https://enginecore.app/">
-  <meta property="og:image" content="https://enginecore.app/og-enginecore.png">
+  <meta property="og:image" content="https://enginecore.app/assets/enginecore-campanha.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta name="twitter:image" content="https://enginecore.app/og-enginecore.png">
+  <meta property="og:image:alt" content="EngineCore e as peças da campanha Que caixa é essa?, piloto interno da PeptiCore.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Agência de Growth e Performance | EngineCore">
-  <meta name="twitter:description" content="Agência de performance, design e automação de funil com relatório semanal auditável: o que foi proposto e o que foi aplicado. Peça o diagnóstico.">
+  <link rel="preload" href="/assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/home.css">
+  <script src="/assets/home.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://enginecore.app/#organization",
+        "@id": "https://enginecore.app/#agencia",
         "name": "EngineCore",
         "url": "https://enginecore.app/",
-        "description": "Agência de performance, design e automação de funil com relatório semanal auditável: o que foi proposto e o que foi aplicado. Peça o diagnóstico.",
-        "logo": "https://enginecore.app/favicon-512.png",
-        "areaServed": "BR",
-        "sameAs": [
-          "https://instagram.com/enginecoreapp"
-        ]
+        "logo": "https://enginecore.app/assets/enginecore-logo.svg",
+        "description": "Agência autônoma de marketing operada por IA. As peças só vão ao ar com aprovação humana.",
+        "parentOrganization": {"@type": "Organization", "name": "MasterCore", "url": "https://mastercore.app/"},
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços de marketing",
+          "itemListElement": [
+            {"@type": "Service", "name": "Agência de growth marketing", "url": "https://enginecore.app/agencia-de-growth-marketing/"},
+            {"@type": "Service", "name": "Agência de tráfego pago", "url": "https://enginecore.app/agencia-de-trafego-pago/"},
+            {"@type": "Service", "name": "Criação de landing page", "url": "https://enginecore.app/criacao-de-landing-page/"},
+            {"@type": "Service", "name": "Automação de WhatsApp com CRM", "url": "https://enginecore.app/automacao-whatsapp-crm/"},
+            {"@type": "Service", "name": "Automação de marketing", "url": "https://enginecore.app/automacao-de-marketing/"}
+          ]
+        }
       },
       {
-        "@type": "WebSite",
-        "name": "EngineCore",
+        "@type": "WebPage",
         "url": "https://enginecore.app/",
-        "publisher": {
-          "@id": "https://enginecore.app/#organization"
-        }
-      },
-      {
-        "@type": "Service",
-        "name": "Conteúdo em Escala",
-        "provider": {
-          "@id": "https://enginecore.app/#organization"
-        }
-      },
-      {
-        "@type": "Service",
-        "name": "Automação de Funil",
-        "provider": {
-          "@id": "https://enginecore.app/#organization"
-        }
-      },
-      {
-        "@type": "Service",
-        "name": "Design de Alta Conversão",
-        "provider": {
-          "@id": "https://enginecore.app/#organization"
-        }
-      },
-      {
-        "@type": "Service",
-        "name": "Performance Paga",
-        "provider": {
-          "@id": "https://enginecore.app/#organization"
+        "inLanguage": "pt-BR",
+        "name": "EngineCore | Agência autônoma de marketing operada por IA",
+        "about": {"@id": "https://enginecore.app/#agencia"},
+        "hasPart": {
+          "@type": "CreativeWork",
+          "name": "Que caixa é essa?",
+          "description": "Piloto interno da PeptiCore para observar descoberta e engajamento.",
+          "url": "https://enginecore.app/#campanha",
+          "datePublished": "2026-12-12",
+          "image": "https://enginecore.app/assets/caixa-1.webp"
         }
       }
     ]
   }
   </script>
-  
-  <!-- Google Fonts: Space Grotesk & Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
-
-  
-  
-  
-
-  <style>
-    :root {
-      --accent: #00E5A0;
-      --accent-secondary: #1B5FFF;
-      --accent-contrast: #061510;
-      --bg: #0D0D0F;
-      --surface: #141419;
-      --surface-glass: rgba(20, 20, 25, 0.72);
-      --border: rgba(255, 255, 255, 0.08);
-      --border-accent: rgba(0, 229, 160, 0.28);
-      --text: #F3F4F6;
-      --text-muted: #9CA3AF;
-      --font-display: 'Space Grotesk', system-ui, sans-serif;
-      --font-body: 'Inter', system-ui, sans-serif;
-    }
-
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: var(--font-body);
-      overflow-x: hidden;
-      margin: 0;
-      padding: 0;
-      line-height: 1.55;
-    }
-
-    h1, h2, h3, h4, .font-heading {
-      font-family: var(--font-display);
-      letter-spacing: -0.03em;
-    }
-
-    /* Subtle background grid & gradient glow */
-    .bg-grid-overlay {
-      position: fixed;
-      inset: 0;
-      background-image: radial-gradient(circle at 50% 0%, rgba(27, 95, 255, 0.12) 0%, transparent 60%),
-                        radial-gradient(circle at 85% 30%, rgba(0, 229, 160, 0.07) 0%, transparent 45%),
-                        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-      background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    .relative-content {
-      position: relative;
-      z-index: 1;
-    }
-
-    /* Header Nav */
-    .nav-bar {
-      position: sticky;
-      top: 0;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      background: rgba(13, 13, 15, 0.85);
-      border-bottom: 1px solid var(--border);
-      z-index: 50;
-      padding: 1rem 0;
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .brand-logo {
-      display: flex;
-      align-items: center;
-      gap: 0.65rem;
-      text-decoration: none;
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 1.35rem;
-      color: #fff;
-    }
-
-    .brand-mark {
-      width: 28px;
-      height: 28px;
-      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-secondary) 100%);
-      border-radius: 6px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: #061510;
-      font-weight: 800;
-      font-size: 0.85rem;
-    }
-
-    .brand-group-tag {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      border: 1px solid var(--border);
-      padding: 0.15rem 0.5rem;
-      border-radius: 9999px;
-      margin-left: 0.35rem;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 1.5rem;
-      align-items: center;
-    }
-
-    .nav-link {
-      color: var(--text-muted);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
-      transition: color 0.15s ease;
-    }
-
-    .nav-link:hover {
-      color: var(--text);
-    }
-
-    /* Hero Section */
-    .hero-section {
-      padding: 4.5rem 0 3.5rem;
-      text-align: center;
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.35rem 0.9rem;
-      background: rgba(0, 229, 160, 0.08);
-      border: 1px solid var(--border-accent);
-      border-radius: 9999px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 1.5rem;
-    }
-
-    .hero-badge .pulse-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      box-shadow: 0 0 10px var(--accent);
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(0.85); }
-    }
-
-    .hero-title {
-      font-size: clamp(2.4rem, 5.5vw, 4.2rem);
-      line-height: 1.08;
-      font-weight: 700;
-      margin: 0 auto 1.25rem;
-      max-width: 900px;
-    }
-
-    .hero-title .gradient-text {
-      background: linear-gradient(135deg, #FFFFFF 40%, var(--accent) 85%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .hero-subtitle {
-      max-width: 780px;
-      margin: 0 auto 2.25rem;
-      font-size: 1.15rem;
-      color: var(--text-muted);
-      line-height: 1.6;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 1rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .cta-microcopy {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      line-height: 1.45;
-      margin: 0 auto;
-      max-width: 560px;
-      text-align: center;
-    }
-
-    .cta-group {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      margin-bottom: 2rem;
-    }
-
-    /* Buttons */
-    .btn-core {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      padding: 0.8rem 1.65rem;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.95rem;
-      text-decoration: none;
-      transition: all 0.18s ease;
-      cursor: pointer;
-    }
-
-    .model-card .btn-core {
-      margin-top: auto;
-      height: 52px;
-      box-sizing: border-box;
-      font-size: 1rem;
-      line-height: 1;
-      text-align: center;
-    }
-
-    .btn-core-primary {
-      background: var(--accent);
-      color: var(--accent-contrast);
-      box-shadow: 0 4px 18px rgba(0, 229, 160, 0.28);
-    }
-
-    .btn-core-primary:hover {
-      background: #0fffb5;
-      transform: translateY(-1px);
-      box-shadow: 0 6px 24px rgba(0, 229, 160, 0.4);
-    }
-
-    .btn-core-secondary {
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    .btn-core-secondary:hover {
-      background: rgba(255, 255, 255, 0.09);
-      border-color: rgba(255, 255, 255, 0.2);
-    }
-
-    .btn-core-outline {
-      border: 1px solid var(--border-accent);
-      color: var(--accent);
-      background: transparent;
-    }
-
-    .btn-core-outline:hover {
-      background: rgba(0, 229, 160, 0.1);
-    }
-
-    /* Micro Highlights */
-    .hero-proof-bar {
-      display: flex;
-      justify-content: center;
-      gap: 2.5rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--border);
-      max-width: 820px;
-      margin: 0 auto;
-      flex-wrap: wrap;
-    }
-
-    .proof-item {
-      text-align: center;
-    }
-
-    .proof-val {
-      font-family: var(--font-display);
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: #fff;
-    }
-
-    .proof-label {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    /* Section Header */
-    .section-head {
-      margin-bottom: 2.75rem;
-      text-align: center;
-    }
-
-    .section-eyebrow {
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--accent);
-      margin-bottom: 0.5rem;
-      display: block;
-    }
-
-    .section-title {
-      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
-      margin-bottom: 0.75rem;
-      font-weight: 700;
-    }
-
-    .section-desc {
-      color: var(--text-muted);
-      max-width: 620px;
-      margin: 0 auto;
-      font-size: 1rem;
-    }
-
-    /* Cards Grid */
-    .feature-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.85rem;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .feature-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-accent);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-    }
-
-    .feature-card-glow {
-      position: absolute;
-      top: 0;
-      right: 0;
-      width: 120px;
-      height: 120px;
-      background: radial-gradient(circle, rgba(0, 229, 160, 0.08) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .feature-icon-box {
-      width: 46px;
-      height: 46px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.25rem;
-      margin-bottom: 1.25rem;
-      color: var(--accent);
-    }
-
-    .feature-title {
-      font-size: 1.25rem;
-      margin-bottom: 0.7rem;
-      font-weight: 600;
-    }
-
-    .feature-desc {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      line-height: 1.55;
-      flex-grow: 1;
-    }
-
-    .feature-tag-list {
-      display: flex;
-      gap: 0.4rem;
-      flex-wrap: wrap;
-      margin-top: 1.25rem;
-    }
-
-    .feature-tag {
-      font-size: 0.74rem;
-      padding: 0.2rem 0.55rem;
-      border-radius: 4px;
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text-muted);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-    }
-
-    /* Process 2x2 / Steps Line */
-    .process-timeline {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.5rem;
-      position: relative;
-    }
-
-    @media (max-width: 768px) {
-      .process-timeline {
-        grid-template-columns: 1fr;
-      }
-      .nav-links {
-        display: none;
-      }
-    }
-
-    .step-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.75rem;
-      position: relative;
-    }
-
-    .step-number {
-      font-family: var(--font-display);
-      font-size: 2.2rem;
-      font-weight: 700;
-      color: rgba(255, 255, 255, 0.15);
-      line-height: 1;
-      margin-bottom: 0.75rem;
-    }
-
-    .step-card.active .step-number {
-      color: var(--accent);
-    }
-
-    .step-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 0.5rem;
-    }
-
-    .step-badge {
-      font-size: 0.72rem;
-      padding: 0.15rem 0.5rem;
-      border-radius: 4px;
-      background: rgba(27, 95, 255, 0.15);
-      color: #79a6ff;
-      border: 1px solid rgba(27, 95, 255, 0.3);
-      font-weight: 600;
-    }
-
-    /* Relatório semanal */
-    #dashboard {
-      padding-inline: clamp(1rem, 3vw, 1.5rem);
-      box-sizing: border-box;
-      scroll-margin-top: 4rem;
-    }
-
-    .dashboard-panel {
-      background: #111116;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: clamp(1rem, 3vw, 2rem);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
-      font-size: 0.95rem;
-      overflow-wrap: anywhere;
-    }
-
-    .dashboard-panel h3 {
-      font-size: 1.25rem;
-      margin: 0 0 0.25rem;
-    }
-
-    .dashboard-panel p {
-      color: var(--text-muted);
-      margin: 0 0 1rem;
-    }
-
-    .report-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 0.75rem;
-      margin: 0 0 2rem;
-    }
-
-    .report-grid:last-child {
-      grid-template-columns: repeat(3, 1fr);
-      margin-bottom: 0;
-    }
-
-    .report-grid > div {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1rem;
-    }
-
-    .report-grid dt, .report-log strong {
-      display: block;
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    .report-grid dd { margin: 0; }
-
-    .report-grid dd + dd {
-      margin-top: auto;
-      padding-top: 0.5rem;
-      border-top: 1px solid var(--border);
-      color: var(--text-muted);
-      font-size: 0.85rem;
-    }
-
-    .report-log {
-      list-style: none;
-      margin: 0 0 2rem;
-      padding: 0;
-      border-top: 1px solid var(--border);
-    }
-
-    .report-log li {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-      padding: 1rem 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    @media (max-width: 960px) {
-      .report-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (max-width: 700px) {
-      .report-grid, .report-grid:last-child, .report-log li {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    /* Models Comparison Cards */
-    .models-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.5rem;
-      margin-top: 1.5rem;
-    }
-
-    @media (max-width: 900px) {
-      .models-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .model-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 2rem 1.75rem;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .model-card:hover {
-      transform: translateY(-4px);
-    }
-
-    .model-card.featured {
-      border-color: var(--accent);
-      background: linear-gradient(180deg, rgba(0, 229, 160, 0.05) 0%, var(--surface) 35%);
-      box-shadow: 0 12px 35px rgba(0, 229, 160, 0.12);
-    }
-
-    .model-highlight-badge {
-      position: absolute;
-      top: -12px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--accent);
-      color: var(--accent-contrast);
-      font-size: 0.72rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      padding: 0.25rem 0.85rem;
-      border-radius: 9999px;
-      white-space: nowrap;
-    }
-
-    .model-name {
-      font-size: 1.35rem;
-      font-weight: 700;
-      margin-bottom: 0.4rem;
-    }
-
-    .model-target {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-bottom: 1.5rem;
-    }
-
-    .model-perk-list {
-      list-style: none;
-      padding: 0;
-      margin: 0 0 1.75rem 0;
-      flex-grow: 1;
-    }
-
-    .model-perk-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.6rem;
-      font-size: 0.9rem;
-      color: #d1d5db;
-      margin-bottom: 0.75rem;
-      line-height: 1.4;
-    }
-
-    .model-perk-icon {
-      color: var(--accent);
-      font-weight: bold;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-
-    /* Differentiators Grid */
-    .diff-list {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.25rem;
-    }
-
-    @media (max-width: 900px) {
-      .diff-list {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .diff-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.4rem;
-      display: flex;
-      gap: 1rem;
-    }
-
-    .diff-check {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: rgba(0, 229, 160, 0.15);
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.85rem;
-      flex-shrink: 0;
-      font-weight: bold;
-    }
-
-    /* Final CTA block */
-    .cta-banner {
-      background: radial-gradient(circle at 50% 0%, rgba(27, 95, 255, 0.22) 0%, transparent 80%),
-                  linear-gradient(180deg, #14141d 0%, #0d0d12 100%);
-      border: 1px solid rgba(0, 229, 160, 0.25);
-      border-radius: 20px;
-      padding: 3.5rem 2rem;
-      text-align: center;
-      margin: 4rem auto;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .cta-banner-title {
-      font-size: clamp(2rem, 4vw, 3rem);
-      margin-bottom: 1rem;
-      font-weight: 700;
-    }
-
-    .cta-banner-desc {
-      color: var(--text-muted);
-      max-width: 600px;
-      margin: 0 auto 2rem;
-      font-size: 1.05rem;
-    }
-
-    /* CTA em duas jornadas — hierarquia restaurada (achado 7 / PD-2710-06) */
-    .cta-journey-client {
-      border-color: rgba(0, 229, 160, 0.48);
-      background: radial-gradient(circle at 50% 0%, rgba(0, 229, 160, 0.16) 0%, transparent 72%),
-                  linear-gradient(180deg, #17171f 0%, #0b0b10 100%);
-      box-shadow: 0 0 0 1px rgba(0, 229, 160, 0.10), 0 20px 55px rgba(0, 0, 0, 0.5);
-      padding: 4.25rem 2rem;
-    }
-    .cta-journey-client .cta-banner-title {
-      font-size: clamp(2.25rem, 4.8vw, 3.5rem);
-      letter-spacing: -0.02em;
-    }
-    .cta-journey-client .cta-banner-desc { font-size: 1.12rem; }
-
-    .cta-journey-inst {
-      text-align: left;
-      padding: 2rem 2.1rem;
-      margin: 0 auto 4rem;
-      background: linear-gradient(180deg, #101017 0%, #0c0c11 100%);
-      border: 1px solid var(--border);
-      box-shadow: none;
-    }
-    .cta-journey-inst .cta-banner-title {
-      font-size: 1.25rem;
-      margin-bottom: 0.6rem;
-    }
-    /* mesmo eixo do titulo: sem max-width centrado nem margem automatica */
-    .cta-journey-inst .cta-banner-desc {
-      margin: 0 0 1.15rem;
-      max-width: 760px;
-      font-size: 0.95rem;
-      line-height: 1.6;
-    }
-    .cta-link-secondary {
-      display: inline-block;
-      color: var(--text-muted);
-      font-size: 0.92rem;
-      font-weight: 600;
-      text-decoration: none;
-      padding-bottom: 2px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.22);
-      transition: color 0.18s ease, border-color 0.18s ease;
-    }
-    .cta-link-secondary:hover {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-
-    /* Footer */
-    .site-footer {
-      border-top: 1px solid var(--border);
-      padding: 3.5rem 0 2rem;
-      background: #09090b;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr;
-      gap: 2.5rem;
-      margin-bottom: 2.5rem;
-    }
-
-    @media (max-width: 768px) {
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .footer-brand {
-      font-family: var(--font-display);
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .footer-links-col h4 {
-      font-size: 0.9rem;
-      color: #fff;
-      margin-bottom: 1rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .footer-links-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-    }
-
-    .footer-links-list a {
-      color: var(--text-muted);
-      text-decoration: none;
-      transition: color 0.15s ease;
-    }
-
-    .footer-links-list a:hover {
-      color: var(--accent);
-    }
-
-    .footer-disclaimer {
-      font-size: 0.78rem;
-      color: #6b7280;
-      line-height: 1.5;
-      padding-top: 1.5rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-      text-align: center;
-    }
-
-  </style>
-  <style>
-    /* Minimal layout fallbacks (formerly artifact-shell helpers) */
-    .shell-container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
-    .shell-section { padding: 4rem 0; }
-    .shell-grid { display: grid; }
-  </style>
 </head>
 <body>
+  <a class="skip" href="#hero">Pular para o conteúdo</a>
+  <header class="shell top">
+    <a href="#hero" aria-label="EngineCore, início"><img class="logo" src="/assets/enginecore-logo.svg" alt="EngineCore" width="174" height="33"></a>
+    <button class="menu" type="button" aria-controls="navegacao" aria-expanded="false" hidden>Menu</button>
+    <nav id="navegacao" aria-label="Principal">
+      <a href="#campanha">A campanha</a>
+      <a href="#processo">Como funciona</a>
+      <a href="#primeiro-cliente">Piloto de 30 dias</a>
+      <a class="outline" href="/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=projeto_pontual">Avaliar meu marketing <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-  <!-- Ambient Grid Glow Overlay -->
-  <div class="bg-grid-overlay" aria-hidden="true"></div>
+  <main>
+    <section class="intro shell" id="hero" aria-labelledby="titulo">
+      <p class="position">Agência autônoma de marketing operada por IA</p>
+      <h1 id="titulo"><span>Sua campanha foi ao ar.</span> O que vale repetir?</h1>
+      <p class="lead">Nossos agentes pesquisam seu público e criam as peças. Só publicam com sua aprovação e usam os dados para propor o próximo teste.</p>
+      <a class="cta" href="/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=projeto_pontual">Avaliar meu marketing <span class="arrow" aria-hidden="true"></span></a>
+      <p class="note">Diagnóstico gratuito em cinco etapas. Se fizer sentido para sua empresa, propomos um piloto de 30 dias.</p>
+    </section>
 
-  <div class="relative-content">
-    
-    <!-- Top Navigation -->
-    <header class="nav-bar">
-      <div class="shell-container nav-inner">
-        <a href="#hero" class="brand-logo" aria-label="EngineCore Início">
-          <picture><source type="image/webp" srcset="logo-enginecore-112.webp"><img src="logo-enginecore-112.png" alt="EngineCore" width="28" height="28" style="width: 28px; height: 28px; object-fit: contain; border-radius: 6px;"></picture>
-          <span>EngineCore</span>
-          <span class="brand-group-tag">Grupo MasterCore</span>
+    <section class="feature" aria-labelledby="caso">
+      <div class="shell spread">
+        <div class="summary">
+          <p class="credit"><strong class="label">PeptiCore</strong> Piloto interno do Grupo MasterCore</p>
+          <h2 id="caso">Que caixa é essa?</h2>
+          <p>Um vídeo, um carrossel, cinco canais.</p>
+        </div>
+        <a class="fan play" href="/assets/que-caixa-e-essa.mp4" aria-label="Assistir ao vídeo Que caixa é essa? da PeptiCore">
+          <img src="/assets/caixa-1-capa.webp" alt="Primeira tela do carrossel com a foto do almoço." width="400" height="500">
+          <img src="/assets/caixa-3-capa.webp" alt="Uma caixa circulada na geladeira." width="400" height="500">
+          <img src="/assets/caixa-video.webp" alt="Cena do vídeo com a pergunta do grupo sobre a caixa." width="400" height="712" fetchpriority="high">
         </a>
+        <a class="see" href="#campanha">Ver a campanha da PeptiCore <span class="arrow" aria-hidden="true"></span></a>
+        <div class="teaser">
+          <p class="label">Hipótese de teste</p>
+          <h3>E se a caixa vier antes do prato?</h3>
+          <p>Parte do público pulou o início do vídeo no Instagram. A ideia é testar duas aberturas e comparar a retenção após três segundos.</p>
+        </div>
+      </div>
+    </section>
 
-        <nav class="nav-links" aria-label="Navegação Principal">
-          <a href="#capacidades" class="nav-link">Capacidades</a>
-          <a href="#processo" class="nav-link">Processo</a>
-          <a href="#dashboard" class="nav-link">Relatório Auditável</a>
-          <a href="#modelos" class="nav-link">Modelos de Contrato</a>
-          <a href="#diferenciais" class="nav-link">Diferenciais</a>
-        </nav>
+    <section class="demo" id="campanha" aria-labelledby="demonstracao">
+      <div class="shell stage">
+        <div class="control">
+          <p class="label">A campanha da PeptiCore</p>
+          <h2 id="demonstracao">Uma ideia, duas peças.</h2>
+          <p>O grupo ignora o almoço e só fala da caixa ao fundo. Escolha o formato e confira a publicação.</p>
+          <div class="prism" aria-hidden="true">
+            <img src="/assets/prisma.webp" alt="" width="1224" height="816" loading="lazy">
+            <svg viewBox="0 0 525 350" fill="none" stroke-width="1.6">
+              <path d="M441 136 Q473 129 517 78" stroke="#00efaf"/>
+              <path d="M441 149 Q476 144 517 120" stroke="#c6fcf8"/>
+              <path d="M441 162 H517" stroke="#e1ceff"/>
+              <path d="M441 175 Q476 181 517 204" stroke="#d1aaff"/>
+              <path d="M441 189 Q473 198 517 246" stroke="#ba89ff"/>
+            </svg>
+            <span>Instagram</span><span>TikTok</span><span>Facebook</span><span>YouTube</span><span>Threads</span>
+          </div>
+          <div class="switch" role="group" aria-label="Formato da campanha" hidden>
+            <button type="button" aria-pressed="true" aria-controls="video"><span aria-hidden="true">▶</span> Vídeo</button>
+            <button type="button" aria-pressed="false" aria-controls="carrossel"><span class="sheets" aria-hidden="true"></span> Carrossel</button>
+          </div>
+          <p class="sr" role="status" id="selecao"></p>
+        </div>
 
+        <article class="piece" id="video" aria-labelledby="formato-video">
+          <a class="film play" href="/assets/que-caixa-e-essa.mp4" aria-label="Assistir ao vídeo da campanha com legendas">
+            <img src="/assets/caixa-video.webp" width="400" height="712" alt="A câmera aproxima a caixa na geladeira atrás do prato de comida.">
+          </a>
+          <div class="destinations">
+            <h3 id="formato-video">Vídeo <span>11,7 s</span></h3>
+            <p class="mini">Ver publicações</p>
+            <ul>
+              <li><a href="https://www.instagram.com/reel/Dg3VM0my7tn/">Instagram Reels</a></li>
+              <li><a href="https://www.tiktok.com/@pepticore.app/video/7718541331374656769">TikTok</a></li>
+              <li><a href="https://www.facebook.com/reel/1881648816181855/">Facebook Reels</a></li>
+              <li><a href="https://www.youtube.com/shorts/mIGm0NlKOOY">YouTube Shorts</a></li>
+            </ul>
+            <p class="mini">O que foi medido</p>
+            <p>O Instagram mostrou alcance, retenção inicial e interações. TikTok e Facebook registraram visualizações. No YouTube, só a publicação foi confirmada.</p>
+          </div>
+        </article>
+
+        <article class="piece" id="carrossel" aria-labelledby="formato-carrossel">
+          <div class="slides" role="group" aria-label="Telas do carrossel">
+            <img src="/assets/caixa-1.webp" width="864" height="1080" loading="lazy" alt="No grupo de peptídeos, alguém posta o prato de comida. Mandei foto do almoço.">
+            <img src="/assets/caixa-2.webp" width="864" height="1080" alt="A primeira resposta chega. Que caixa é essa ali atrás?" loading="lazy">
+            <img src="/assets/caixa-3.webp" width="864" height="1080" loading="lazy" alt="Força-tarefa acionada. A caixa é destacada no fundo da geladeira como evidência A.">
+            <img src="/assets/caixa-4.webp" width="864" height="1080" alt="Relatório do grupo. Ninguém comentou o almoço. Caixa sob investigação. O arroz nem foi ouvido. Manda pra quem dá zoom em tudo." loading="lazy">
+            <div class="pager" hidden>
+              <button type="button" aria-label="Tela anterior">←</button>
+              <span role="status" aria-atomic="true">1 de 4</span>
+              <button type="button" aria-label="Próxima tela">→</button>
+            </div>
+          </div>
+          <div class="destinations">
+            <h3 id="formato-carrossel">Carrossel</h3>
+            <p class="mini">Ver publicação</p>
+            <ul><li><a href="https://www.threads.com/@pepticore.app/post/Dg3VXkYjSaO">Threads</a></li></ul>
+            <p class="mini">O que foi medido</p>
+            <p>O Threads registrou visualizações. Alcance por pessoa e compartilhamentos ficaram sem medição neste recorte.</p>
+          </div>
+        </article>
+      </div>
+      <div class="shell footnote">
+        <p>PeptiCore · Cena fictícia com imagens geradas por IA.</p>
+        <details>
+          <summary>Transcrição do vídeo</summary>
+          <p>Sem narração. Na foto de um prato, lê-se “Mandei foto do almoço”. Um alerta soa. “Que caixa é essa ali atrás?” A câmera aproxima uma caixa na geladeira. Ouvem-se batidas. “Operação Caixa ao Fundo. Força-tarefa acionada.”</p>
+          <p>Surge o relatório do grupo. “Almoço. Ninguém comentou. Caixa. Sob investigação.” Outro alerta. Volta a foto do prato. “O arroz nem foi ouvido. Manda pra quem dá zoom em tudo.”</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="report" id="dashboard" aria-labelledby="decisao">
+      <div class="shell columns">
         <div>
-          <a href="https://enginecore.app/qualificacao/?utm_source=site&utm_medium=landing&utm_campaign=projeto_pontual"
-             class="btn-core btn-core-primary" 
-             target="_blank" 
-             rel="noopener noreferrer"
-             style="font-size: 0.85rem; padding: 0.5rem 1.1rem;">
-            Iniciar projeto
-          </a>
+          <p class="label">Relatório da campanha</p>
+          <h2 id="decisao">E se a caixa vier antes do prato?</h2>
+          <p class="intro-text">No Instagram, parte do público saiu nos primeiros três segundos. A abertura é o primeiro ponto a investigar.</p>
         </div>
-      </div>
-    </header>
-
-    <!-- SECTION 1: HERO INSTITUCIONAL -->
-    <section id="hero" class="hero-section shell-container">
-      <div class="hero-badge">
-        <span class="pulse-dot"></span>
-        <span>Agência de performance operada por IA autônoma — com supervisão humana</span>
-      </div>
-
-      <h1 class="hero-title">
-        A agência que aposta no resultado <br>
-        <span class="gradient-text">Você só ganha quando o resultado aparece</span>
-      </h1>
-
-      <p class="hero-subtitle">
-        <strong>Agência de performance e aceleração digital operada por IA autônoma</strong> — alinhamento total de incentivos, métricas auditáveis e risco invertido: você paga menos no fixo e nós ganhamos mais se você crescer.
-      </p>
-
-      <div class="cta-group">
-        <div class="hero-actions">
-          <!-- CTA Primário Hero -->
-          <a href="https://enginecore.app/qualificacao/?utm_source=site&utm_medium=landing&utm_campaign=projeto_pontual"
-             class="btn-core btn-core-primary" 
-             target="_blank" 
-             rel="noopener noreferrer">
-            <span>Peça o diagnóstico gratuito</span>
-            <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
-          </a>
-
-          <!-- CTA Secundário Hero -->
-          <a href="#modelos" 
-             class="btn-core btn-core-secondary" 
-             rel="noopener noreferrer">
-            <span>Ver pacotes</span>
-            <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
-          </a>
+        <div>
+          <dl class="timeline">
+            <dt>Proposto <span>11 dez 2026</span></dt>
+            <dd>Usar o detalhe escondido na foto para despertar curiosidade e incentivar compartilhamentos. A equipe aprovou o vídeo e o carrossel antes da publicação.</dd>
+            <dt>Aplicado <span>12 dez 2026</span></dt>
+            <dd>O vídeo abriu com o prato. O carrossel revelou a caixa na terceira tela. A conferência das publicações confirmou os cinco destinos.</dd>
+            <dt>Próximo teste <span>Hipótese</span></dt>
+            <dd>Comparar a abertura com o prato e outra com a caixa. Manter o restante do vídeo, o público e o período de comparação iguais. Ver em qual versão mais gente continua após três segundos.</dd>
+          </dl>
+          <p class="source">Fonte · Metricool Planner e métricas da PeptiCore, de 12 a 15 de dezembro de 2026. Consulta em 15/12 às 20h55 (Brasília). Cobertura parcial e diferente por rede.</p>
         </div>
-        <p class="cta-microcopy">
-          Jornada de qualificação de ~3 minutos: você responde perguntas rápidas e sai com um diagnóstico de crescimento e a proposta certa na mão.
-        </p>
-      </div>
-
-      <!-- Quick Metrics Proof Bar -->
-      <div class="hero-proof-bar">
-        <div class="proof-item">
-          <div class="proof-val">6+ Redes</div>
-          <div class="proof-label">Canais sob demanda</div>
-        </div>
-        <div class="proof-item">
-          <div class="proof-val">100% Auditável</div>
-          <div class="proof-label">Proposto vs. Aplicado</div>
-        </div>
-        <div class="proof-item">
-          <div class="proof-val">3 Modelos</div>
-          <div class="proof-label">Em um só contrato</div>
-        </div>
-        <div class="proof-item">
-          <div class="proof-val">&lt; 3 Min</div>
-          <div class="proof-label">Lead ao WhatsApp/CRM</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 2: QUATRO CARDS DE VALOR -->
-    <section id="capacidades" class="shell-section shell-container">
-      <div class="section-head">
-        <span class="section-eyebrow">Capacidade Operacional</span>
-        <h2 class="section-title">Não vendemos horas avulsas. Entregamos a máquina completa.</h2>
-        <p class="section-desc">Uma esteira de engenharia comercial e criativa calibrada para gerar demanda previsível e ROI real.</p>
-      </div>
-
-      <div class="shell-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem;">
-        
-        <!-- Card 1 -->
-        <div class="feature-card">
-          <div class="feature-card-glow"></div>
-          <div class="feature-icon-box">⚡</div>
-          <h3 class="feature-title">Conteúdo em Escala</h3>
-          <p class="feature-desc">
-            Esteira multi-plataforma orientada às 6 redes principais — LinkedIn, Instagram, Facebook, X (Twitter), TikTok e YouTube — com flexibilidade total para atender as redes que o cliente usar, sem limite fixo (sob demanda), fragmentando cada tema central em lotes otimizados em uma única passada.
-          </p>
-          <div class="feature-tag-list">
-            <span class="feature-tag">Multi-formato</span>
-            <span class="feature-tag">Batching</span>
-            <span class="feature-tag">6 Redes Principais</span>
-            <span class="feature-tag">Canais Sob Demanda</span>
-          </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="feature-card">
-          <div class="feature-card-glow"></div>
-          <div class="feature-icon-box">🔄</div>
-          <h3 class="feature-title">Automação de Funil</h3>
-          <p class="feature-desc">
-            Integração ponta a ponta CRM + WhatsApp + e-mail marketing. Da captura no clique até o encaminhamento qualificado para o fechamento dos seus vendedores com SLA instantâneo.
-          </p>
-          <p style="margin-top: .8rem; font-size: .9rem; color: var(--accent);"><a style="color: inherit; text-decoration: underline;" href="/automacao-whatsapp-crm/">automação de WhatsApp com CRM</a> · <a style="color: inherit; text-decoration: underline;" href="/automacao-de-marketing/">automação de marketing</a></p>
-          <div class="feature-tag-list">
-            <span class="feature-tag">CRM Sync</span>
-            <span class="feature-tag">WhatsApp API</span>
-            <span class="feature-tag">Lead Routing</span>
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="feature-card">
-          <div class="feature-card-glow"></div>
-          <div class="feature-icon-box">📐</div>
-          <h3 class="feature-title">Design de Alta Conversão</h3>
-          <p class="feature-desc">
-            Landing pages velozes, modulares e criativos orientados a CRO (Conversion Rate Optimization). Layouts sem excessos com arquitetura persuasiva desenhada para taxa de resposta direta.
-          </p>
-          <p style="margin-top: .8rem; font-size: .9rem; color: var(--accent);"><a style="color: inherit; text-decoration: underline;" href="/criacao-de-landing-page/">criação de landing page</a></p>
-          <div class="feature-tag-list">
-            <span class="feature-tag">LPs Rápidas</span>
-            <span class="feature-tag">A/B Testing</span>
-            <span class="feature-tag">Copy Persuasivo</span>
-          </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="feature-card">
-          <div class="feature-card-glow"></div>
-          <div class="feature-icon-box">📈</div>
-          <h3 class="feature-title">Performance Paga</h3>
-          <p class="feature-desc">
-            Gestão de tráfego com obsessão métrica por CAC (Custo de Aquisição de Cliente), ROAS e escalabilidade. Otimização semanal baseada em margem de contribuição líquida.
-          </p>
-          <p style="margin-top: .8rem; font-size: .9rem; color: var(--accent);"><a style="color: inherit; text-decoration: underline;" href="/agencia-de-trafego-pago/">agência de tráfego pago</a></p>
-          <div class="feature-tag-list">
-            <span class="feature-tag">Meta Ads</span>
-            <span class="feature-tag">Google Search/PMax</span>
-            <span class="feature-tag">Controle de CAC</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SECTION 3: PILARES / MODELO DE ENTREGA (Discovery → MVP → Growth) -->
-    <section id="processo" class="shell-section shell-container">
-      <div class="section-head">
-        <span class="section-eyebrow">Método de Engenharia</span>
-        <h2 class="section-title">Como a esteira EngineCore opera</h2>
-        <p class="section-desc">Ciclo contínuo de 3 fases: do diagnóstico analítico à escala orientada a margem.</p>
-      </div>
-
-      <div class="process-timeline">
-        
-        <!-- Pilar 1 -->
-        <div class="step-card">
-          <div class="step-header">
-            <span class="step-badge">Fase 01</span>
-            <span style="font-size: 0.8rem; color: var(--text-muted);">Semana 1</span>
-          </div>
-          <div class="step-number">01</div>
-          <h3 class="font-heading" style="font-size: 1.3rem; margin-bottom: 0.6rem;">Discovery & Diagnóstico</h3>
-          <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.5;">
-            Diagnóstico profundo de dados históricos, análise de gargalos no funil, mapeamento de concorrência e definição matemática dos KPIs de sucesso (CAC alvo, LTV e ROAS mínimo).
-          </p>
-        </div>
-
-        <!-- Pilar 2 -->
-        <div class="step-card active">
-          <div class="step-header">
-            <span class="step-badge" style="background: rgba(0, 229, 160, 0.15); color: var(--accent); border-color: var(--border-accent);">Fase 02</span>
-            <span style="font-size: 0.8rem; color: var(--accent);">Semana 2 a 3</span>
-          </div>
-          <div class="step-number">02</div>
-          <h3 class="font-heading" style="font-size: 1.3rem; margin-bottom: 0.6rem;">MVP de Ativos em Produção</h3>
-          <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.5;">
-            Subida da primeira esteira com landing page proprietária, integrações de WhatsApp/CRM testadas e os primeiros lotes de anúncios e conteúdos validados em público de teste.
-          </p>
-        </div>
-
-        <!-- Pilar 3 -->
-        <div class="step-card">
-          <div class="step-header">
-            <span class="step-badge">Fase 03</span>
-            <span style="font-size: 0.8rem; color: var(--text-muted);">Contínuo</span>
-          </div>
-          <div class="step-number">03</div>
-          <h3 class="font-heading" style="font-size: 1.3rem; margin-bottom: 0.6rem;">Growth & Escala Auditada</h3>
-          <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.5;">
-            Escala agressiva apenas no que demonstrou tração real. Otimização dos criativos vencedores, realocação de verba e emissão do relatório auditável sem achismo.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- SECTION 4: RELATÓRIO SEMANAL -->
-    <section id="dashboard" class="shell-section shell-container">
-      <div class="section-head">
-        <span class="section-eyebrow">Modelo de relatório semanal</span>
-        <h2 class="section-title">Relatório Semanal Auditável</h2>
-        <p class="section-desc">Toda semana, confira a origem dos indicadores, as mudanças que chegaram à produção e os próximos testes.</p>
-      </div>
-
-      <div class="dashboard-panel">
-        <h3>Painel de indicadores acompanhados</h3>
-        <p>Atualização semanal com comparação à semana anterior.</p>
-        <dl class="report-grid">
-          <div>
-            <dt>CAC</dt>
-            <dd>Investimento em aquisição por novo cliente.</dd>
-            <dd>Meta Ads, Google Ads e CRM</dd>
-          </div>
-          <div>
-            <dt>ROAS</dt>
-            <dd>Receita atribuída por real investido em mídia.</dd>
-            <dd>Meta Ads, Google Ads e CRM</dd>
-          </div>
-          <div>
-            <dt>Leads Qualificados</dt>
-            <dd>Contatos que atingiram os critérios de qualificação.</dd>
-            <dd>CRM · Histórico de etapas</dd>
-          </div>
-          <div>
-            <dt>Conversão da LP</dt>
-            <dd>Parcela das sessões com envio do formulário.</dd>
-            <dd>GA4 · Eventos da página</dd>
-          </div>
+        <dl class="evidence">
+          <div><dt>Publicação</dt><dd>Cinco canais confirmados</dd></div>
+          <div><dt>Alcance</dt><dd>Parcial, no Instagram</dd></div>
+          <div><dt>Contatos</dt><dd>Sem medição</dd></div>
+          <div><dt>Receita</dt><dd>Sem medição</dd></div>
         </dl>
+        <p class="limit">O piloto mediu descoberta e engajamento. Visualizações podem incluir repetições. Não houve medição de vendas.</p>
+      </div>
+    </section>
 
-        <h3>Proposto ≠ Aplicado</h3>
-        <p>Exemplos de decisões e registros da semana.</p>
-        <ul class="report-log">
-          <li>
-            <span><strong>Proposto</strong>Medir envios do formulário</span>
-            <span><strong>Aprovado e aplicado</strong>Evento publicado no GA4</span>
-            <span><strong>Registro</strong>Aprovação no chamado e versão publicada no Tag Manager</span>
-          </li>
-          <li>
-            <span><strong>Proposto</strong>Reduzir os campos do formulário</span>
-            <span><strong>Em análise</strong>Formulário mantido em produção</span>
-            <span><strong>Registro</strong>Proposta no chamado, aguardando aprovação</span>
-          </li>
-        </ul>
+    <section class="shell block" id="processo" aria-labelledby="aprovacao">
+      <p class="label">Como funciona a agência autônoma</p>
+      <h2 id="aprovacao">Os agentes executam.<br>Você decide o que vai ao ar.</h2>
+      <div class="steps" id="diferenciais">
+        <div>
+          <h3>Antes da campanha</h3>
+          <p>Você define o objetivo e os limites de investimento. Os agentes de IA pesquisam o público, propõem uma ideia e preparam as peças para cada canal.</p>
+        </div>
+        <div>
+          <h3>Na sua aprovação</h3>
+          <p>Você confere os textos, as imagens, os canais e a verba. Pode aprovar, pedir ajustes ou recusar. Só o que recebeu seu aval segue para publicação.</p>
+        </div>
+        <div>
+          <h3>Depois da publicação</h3>
+          <p>Os agentes verificam os links e comparam os dados disponíveis com a meta. Você recebe o que foi proposto, o que foi aplicado e a hipótese para o próximo teste.</p>
+        </div>
+      </div>
+    </section>
 
-        <h3>Entregas da semana &amp; Próximos testes</h3>
-        <p>Itens-modelo do acompanhamento semanal.</p>
-        <dl class="report-grid">
-          <div>
-            <dt>Entregue</dt>
-            <dd>Evento de envio do formulário no GA4.</dd>
-          </div>
-          <div>
-            <dt>Em validação</dt>
-            <dd>Conferência dos envios com os contatos registrados no CRM.</dd>
-          </div>
-          <div>
-            <dt>Fila da próxima semana</dt>
-            <dd>Após aprovação, testar o formulário curto e depois variar o texto do botão.</dd>
-          </div>
+    <section class="pilot" id="primeiro-cliente" aria-labelledby="piloto">
+      <div class="shell block columns">
+        <div>
+          <p class="label">Piloto de 30 dias</p>
+          <h2 id="piloto">O que justificaria investir de novo?</h2>
+          <p class="intro-text">Se sua prioridade é gerar oportunidades, por exemplo, podemos acompanhar quantos contatos têm o perfil que a equipe comercial procura.</p>
+        </div>
+        <dl class="timeline">
+          <dt>No início</dt>
+          <dd>Registramos o ponto de partida e combinamos com você uma meta, a fonte dos dados, o orçamento e o critério para avaliar o teste.</dd>
+          <dt>Toda semana</dt>
+          <dd>Você confere o que foi publicado, o que mudou em relação ao início e o que ainda não dá para medir. Cada ajuste passa pela sua aprovação.</dd>
+          <dt>Ao final dos 30 dias</dt>
+          <dd>Comparamos os dados com a meta combinada. Você decide se vale continuar, ajustar a estratégia ou encerrar o piloto.</dd>
         </dl>
       </div>
     </section>
 
-    <!-- SECTION 5: MODELOS DE PARCERIA (Decisão C+E: Studio Híbrido) -->
-    <section id="modelos" class="shell-section shell-container">
-      <div class="section-head">
-        <span class="section-eyebrow">Régua de Preços</span>
-        <h2 class="section-title">Diagnóstico gratuito + piloto de 30 dias</h2>
-        <p class="section-desc">Identifique os gargalos do seu funil e acompanhe, a cada semana, o que foi proposto e o que foi aplicado no piloto.</p>
-      </div>
-
-      <div class="models-grid">
-
-        <!-- Modelo 1: Simples -->
-        <div class="model-card featured">
-          <div class="model-highlight-badge">Porta de Entrada</div>
-          <div class="model-name">Pacote Simples</div>
-          <div class="model-target">Projeto pontual para validar a esteira com risco controlado.</div>
-
-          <ul class="model-perk-list">
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span><strong>Landing Page de Alto Padrão</strong> projetada e codificada para conversão máxima.</span>
-            </li>
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span><strong>Automação de Lead + WhatsApp:</strong> lead pingou no formulário, chega direto no atendente.</span>
-            </li>
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Prazo e KPI claros pré-fixados com entrega expressa.</span>
-            </li>
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Sem retenção forçada ou contrato de 12 meses.</span>
-            </li>
-          </ul>
-
-          <a href="https://enginecore.app/qualificacao/?utm_source=site&utm_medium=landing&utm_campaign=pacote_simples"
-             class="btn-core btn-core-primary" 
-             target="_blank" 
-             rel="noopener noreferrer" 
-             style="width: 100%;">
-            Iniciar por Simples
-          </a>
-        </div>
-
-        <!-- Modelo 2: Médio -->
-        <div class="model-card">
-          <div class="model-name">Pacote Médio</div>
-          <div class="model-target">Escopo dedicado com previsibilidade operacional contínua.</div>
-
-          <ul class="model-perk-list">
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Escopo dedicado: Conteúdo contínuo, automações profundas ou tráfego pago.</span>
-            </li>
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Esteira recorrente com SLA ágil e prioridade na fila.</span>
-            </li>
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Relatório auditável mensal de entregas: proposto vs. executado.</span>
-            </li>
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Custo mensal fixo e previsível sem surpresas no balanço.</span>
-            </li>
-          </ul>
-
-          <a href="https://enginecore.app/qualificacao/?utm_source=site&utm_medium=landing&utm_campaign=pacote_medio"
-             class="btn-core btn-core-secondary" 
-             target="_blank" 
-             rel="noopener noreferrer" 
-             style="width: 100%;">
-            Escolher Médio
-          </a>
-        </div>
-
-        <!-- Modelo 3: Top -->
-        <div class="model-card">
-          <div class="model-name">Pacote Top</div>
-          <div class="model-target">Skin in the game: a gente entra no seu jogo — valor mínimo, verba de mídia e fatia do crescimento. Nosso lucro é o seu lucro.</div>
-
-          <ul class="model-perk-list">
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Só ganhamos se VOCÊ ganhar: remuneração atrelada ao incremento de receita/MRR, medida em tracking auditável.</span>
-            </li>
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Valor base mínimo — o grosso do ganho vem do resultado, não do contrato.</span>
-            </li>
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Gestão de mídia com % sobre verba + upside de performance: quanto sua receita sobe, mais nós sobemos juntos.</span>
-            </li>
-            <li class="model-perk-item">
-              <span class="model-perk-icon">✓</span>
-              <span>Vagas limitadas: elegibilidade por maturidade comercial — escolhemos as operações onde dá pra dobrar o caixa.</span>
-            </li>
-          </ul>
-
-          <a href="https://enginecore.app/qualificacao/?utm_source=site&utm_medium=landing&utm_campaign=pacote_top"
-             class="btn-core btn-core-outline" 
-             target="_blank" 
-             rel="noopener noreferrer" 
-             style="width: 100%;">
-            Quero o Pacote Top (vagas limitadas)
-          </a>
-        </div>
-
-      </div>
-
-      <div style="text-align: center; margin-top: 2rem;">
-        <span style="font-size: 0.9rem; color: var(--text-muted); background: rgba(255,255,255,0.03); border: 1px solid var(--border); padding: 0.5rem 1.25rem; border-radius: 9999px; display: inline-block;">
-          ✨ <strong>Pacote Fundador (3–5 primeiros clientes):</strong> valor base reduzido, case público com métricas reais e opcional participação no crescimento da sua venture. Você vira a prova viva de efetividade.
-        </span>
-      </div>
+    <section class="shell block" id="capacidades" aria-labelledby="servicos">
+      <p class="label">Serviços</p>
+      <h2 id="servicos">Onde sua campanha trava?</h2>
+      <ul class="services">
+        <li><a href="/agencia-de-growth-marketing/"><span>Há muitas ideias e pouca clareza sobre qual testar.</span>Agência de growth marketing</a></li>
+        <li><a href="/agencia-de-trafego-pago/"><span>Os anúncios atraem gente fora do perfil.</span>Agência de tráfego pago</a></li>
+        <li><a href="/criacao-de-landing-page/"><span>Há cliques, mas poucos pedidos de contato.</span>Criação de landing page</a></li>
+        <li><a href="/automacao-whatsapp-crm/"><span>Os pedidos se perdem entre as conversas.</span>Automação de WhatsApp com CRM</a></li>
+        <li><a href="/automacao-de-marketing/"><span>O acompanhamento depende de tarefas manuais.</span>Automação de marketing</a></li>
+      </ul>
+      <details id="modelos">
+        <summary>Como contratar a EngineCore</summary>
+        <dl>
+          <dt><a href="/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=pacote_simples">Simples · Projeto pontual</a></dt>
+          <dd>Para uma entrega definida, como uma página com captação pelo WhatsApp. Preço fixo pelo projeto.</dd>
+          <dt><a href="/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=pacote_medio">Médio · Operação contínua</a></dt>
+          <dd>Para manter conteúdo, automações ou campanhas de mídia em andamento. Mensalidade fixa pelo escopo combinado.</dd>
+          <dt><a href="/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=pacote_top">Top · Base e desempenho</a></dt>
+          <dd>Para quem consegue atribuir crescimento à campanha. Valor base e verba de mídia, com parcela variável apenas sobre o crescimento atribuível conforme o acordo.</dd>
+        </dl>
+        <p>O diagnóstico é gratuito. O piloto tem escopo e preço combinados antes do início. Não há garantia de receita.</p>
+        <a href="/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=avaliar_opcoes">Avaliar os modelos para minha empresa</a>
+      </details>
     </section>
 
-    <!-- SECTION 6: DIFERENCIAIS COMPETITIVOS -->
-    <section id="diferenciais" class="shell-section shell-container">
-      <div class="section-head">
-        <span class="section-eyebrow">Vantagem Operacional</span>
-        <h2 class="section-title">Por que a EngineCore supera a agência tradicional</h2>
-        <p class="section-desc">Substituímos reuniões de alinhamento intermináveis e horas fictícias por automação, tracking e métricas de caixa.</p>
-        <p style="margin-top: .8rem; font-size: .9rem; color: var(--accent);"><a style="color: inherit; text-decoration: underline;" href="/agencia-de-growth-marketing/">agência de growth marketing</a></p>
-      </div>
-
-      <div class="diff-list">
-        
-        <div class="diff-card">
-          <div class="diff-check">✓</div>
-          <div>
-            <h4 style="font-size: 1.05rem; margin-bottom: 0.3rem;">Esteira Automatizada de Custo Imbatível</h4>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Produção inteligente de ativos sem o peso morto estrutural das agências clássicas. Mais velocidade e menor CAC.</p>
-          </div>
-        </div>
-
-        <div class="diff-card">
-          <div class="diff-check">✓</div>
-          <div>
-            <h4 style="font-size: 1.05rem; margin-bottom: 0.3rem;">3 Modelos de Cobrança Num Só Contrato</h4>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Flexibilidade para começar por um sprint rápido e evoluir para coparticipação em faturamento.</p>
-          </div>
-        </div>
-
-        <div class="diff-card">
-          <div class="diff-check">✓</div>
-          <div>
-            <h4 style="font-size: 1.05rem; margin-bottom: 0.3rem;">Relatório Auditável: Proposto ≠ Aplicado</h4>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Comprovação transparente de cada ação executada. Sem métricas de vaidade ou relatórios de 40 páginas sem conclusão.</p>
-          </div>
-        </div>
-
-        <div class="diff-card">
-          <div class="diff-check">✓</div>
-          <div>
-            <h4 style="font-size: 1.05rem; margin-bottom: 0.3rem;">Vende Resultado, Não Horas</h4>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Nenhum cliente quer pagar por 'horas trabalhadas'. Nosso compromisso é com o fluxo de leads, CAC e vendas fechadas.</p>
-          </div>
-        </div>
-
-        <div class="diff-card">
-          <div class="diff-check">✓</div>
-          <div>
-            <h4 style="font-size: 1.05rem; margin-bottom: 0.3rem;">Funil → CRM → WhatsApp Integrado</h4>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">A esteira não para no criativo: conectamos o anúncio até a notificação em tempo real na mão do seu time comercial.</p>
-          </div>
-        </div>
-
-        <div class="diff-card">
-          <div class="diff-check">✓</div>
-          <div>
-            <h4 style="font-size: 1.05rem; margin-bottom: 0.3rem;">Supervisão Técnica MasterCore</h4>
-            <p style="font-size: 0.88rem; color: var(--text-muted);">Segurança, infraestrutura de dados e padrão de governança institucional do ecossistema MasterCore.</p>
-          </div>
-        </div>
-
-      </div>
+    <section class="close" aria-labelledby="convite">
+      <p class="label">Diagnóstico gratuito em cinco etapas</p>
+      <h2 id="convite">Qual será o seu próximo teste?</h2>
+      <a class="cta" href="/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=projeto_pontual">Avaliar meu marketing <span class="arrow" aria-hidden="true"></span></a>
     </section>
+  </main>
 
-    <!-- SECTION 6.5: PRIMEIRO CLIENTE (MC-LANDING-ALIGN-01 item 3.1) -->
-    <section class="shell-section shell-container" id="primeiro-cliente">
-      <div class="section-head">
-        <span class="section-eyebrow">Track Record Interno</span>
-        <h2 class="section-title">Primeiro cliente: a própria casa</h2>
-        <p class="section-desc">A EngineCore nasceu para operar o growth das empresas do Grupo MasterCore. Nas campanhas internas, aplica a mesma esteira que você contrata: diagnóstico, MVP de ativos e escala auditada com relatório Proposto ≠ Aplicado. O próximo cliente pode ser o seu.</p>
-      </div>
-    </section>
+  <footer class="shell" id="ecossistema">
+    <a href="#hero" aria-label="EngineCore, voltar ao início"><img class="logo" src="/assets/enginecore-logo.svg" alt="EngineCore" width="174" height="33"></a>
+    <p>© <span id="currentYear">2026</span> EngineCore · Grupo <a href="https://mastercore.app/?utm_source=enginecore&amp;utm_medium=landing&amp;utm_campaign=ecossistema">MasterCore</a></p>
+    <nav aria-label="Rodapé">
+      <a href="#dashboard">Relatório</a>
+      <a href="#capacidades">Serviços</a>
+      <a href="#modelos">Contratação</a>
+      <a href="/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=parceria">Parcerias</a>
+      <a href="https://instagram.com/enginecoreapp">Instagram</a>
+    </nav>
+  </footer>
 
-    <!-- SECTION 7: CTA FINAL — JORNADA CLIENTE (reestruturado 28/10) -->
-    <section class="shell-container">
-      <div class="cta-banner cta-journey-client">
-        <h2 class="cta-banner-title">Vamos falar de crescimento?</h2>
-        <p class="cta-banner-desc">
-          Diagnóstico gratuito + piloto de 30 dias
-        </p>
-
-        <div style="display: flex; flex-direction: column; align-items: center; gap: 0.9rem;">
-          <a href="https://enginecore.app/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=projeto_pontual"
-             class="btn-core btn-core-primary"
-             style="font-size: 1.15rem; padding: 1.05rem 2.8rem;"
-             target="_blank"
-             rel="noopener noreferrer">
-            <span>Peça o diagnóstico gratuito</span>
-            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
-          </a>
-
-          <p class="cta-microcopy">
-            Jornada de qualificação de ~3 minutos: você responde perguntas rápidas e sai com um diagnóstico de crescimento e a proposta certa na mão.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- RODAPÉ -->
-    <!-- Bloco Ecossistema — JORNADA INSTITUCIONAL (reestruturado 28/10) -->
-    <section class="shell-container" id="ecossistema" style="padding-bottom: 3rem;">
-      <div class="cta-banner cta-journey-inst">
-        <h2 class="cta-banner-title">O Ecossistema MasterCore</h2>
-        <p class="cta-banner-desc">A EngineCore &eacute; o bra&ccedil;o de growth digital do <a href="https://mastercore.app/?utm_source=enginecore&amp;utm_medium=landing&amp;utm_campaign=ecossistema" target="_blank" rel="noopener noreferrer" style="color: var(--text); text-decoration: underline; text-decoration-color: rgba(255,255,255,0.28); text-underline-offset: 3px;">Grupo MasterCore</a>, operando com o mesmo padr&atilde;o de governan&ccedil;a que nasce cada venture do grupo: telemetria audit&aacute;vel e supervis&atilde;o humana mandat&oacute;ria.</p>
-        <a href="https://enginecore.app/qualificacao/?utm_source=site&amp;utm_medium=landing&amp;utm_campaign=parceria" target="_blank" rel="noopener noreferrer" class="cta-link-secondary">Fale sobre Parceria B2B</a>
-      </div>
-    </section>
-
-    <footer class="site-footer">
-      <div class="shell-container">
-        <div class="footer-grid">
-          
-          <div>
-            <div class="footer-brand">
-              <picture><source type="image/webp" srcset="logo-enginecore-112.webp"><img src="logo-enginecore-112.png" alt="EngineCore" width="24" height="24" style="width: 24px; height: 24px; object-fit: contain; border-radius: 5px;"></picture>
-              <span>EngineCore</span>
-            </div>
-            <p style="max-width: 380px; font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1.25rem;">
-              Fábrica de Crescimento como Serviço. Automação, performance e CRO com esteira proprietária e relatórios auditáveis. Agência do grupo MasterCore.
-            </p>
-            <div style="font-size: 0.85rem; color: #9ca3af; display: flex; flex-direction: column; gap: 0.35rem;">
-              <div>Domínio: <strong style="color: #fff;">enginecore.app</strong></div>
-              <div>Instagram / Social: <a href="https://instagram.com/enginecoreapp" style="color: #fff; text-decoration: none;"><strong>@enginecoreapp</strong></a></div>
-            </div>
-          </div>
-
-          <div class="footer-links-col">
-            <h4>Soluções</h4>
-            <ul class="footer-links-list">
-              <li><a href="#capacidades">Conteúdo em Escala</a></li>
-              <li><a href="#capacidades">Automação de Funil & CRM</a></li>
-              <li><a href="#capacidades">Design & CRO</a></li>
-              <li><a href="#capacidades">Performance Paga</a></li>
-              <li><a href="#dashboard">Relatório Auditável</a></li>
-            </ul>
-          </div>
-
-          <div class="footer-links-col">
-            <h4>Contratação</h4>
-            <ul class="footer-links-list">
-              <li><a href="https://enginecore.app/qualificacao/?utm_source=site&utm_medium=landing&utm_campaign=projeto_pontual">Projeto Pontual</a></li>
-              <li><a href="https://enginecore.app/qualificacao/?utm_source=site&utm_medium=landing&utm_campaign=avaliar_opcoes">Retainer Mensal</a></li>
-              <li><a href="https://enginecore.app/qualificacao/?utm_source=site&utm_medium=landing&utm_campaign=parceria">Modelo por Resultado</a></li>
-              <li><a href="https://enginecore.app/qualificacao/?utm_source=site&utm_medium=landing&utm_campaign=avaliar_opcoes">Qualificação de Empresa</a></li>
-            </ul>
-          </div>
-
-        </div>
-
-        <div class="footer-disclaimer">
-          Resultados dependem do contexto de cada cliente; toda entrega acompanha relatório auditável. <br>
-          &copy; <span id="currentYear"></span> EngineCore — Uma divisão do ecossistema MasterCore. Todos os direitos reservados.<br>
-          <span style="display:block; margin-top:0.6rem; color: var(--text-muted); font-size: 0.85rem; font-style: italic;">Construímos e operamos empresas hiperautomatizadas — do software ao crescimento. Tecnologia proprietária, governança auditável e risco de execução do nosso lado.</span>
-          <span style="display:block; margin-top:0.6rem; font-weight: 700; color: #fff;">EngineCore — empresa do Grupo MasterCore.</span>
-        </div>
-      </div>
-    </footer>
-
-  </div>
-
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      // Set current year
-      const yearEl = document.getElementById("currentYear");
-      if (yearEl) yearEl.textContent = new Date().getFullYear();
-    });
-  </script>
-
+  <dialog aria-labelledby="filme">
+    <div>
+      <h2 id="filme">Que caixa é essa?</h2>
+      <form method="dialog"><button autofocus aria-label="Fechar vídeo">×</button></form>
+    </div>
+    <video controls playsinline preload="none" poster="/assets/caixa-video.webp" aria-label="Vídeo do piloto da PeptiCore">
+      <source src="/assets/que-caixa-e-essa.mp4" type="video/mp4">
+      <track kind="captions" srclang="pt-BR" label="Português do Brasil" src="/assets/caixa.vtt">
+    </video>
+  </dialog>
 </body>
 </html>
