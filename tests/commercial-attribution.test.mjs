@@ -61,3 +61,23 @@ test('returning to the form without tags retains earlier campaign', async () => 
   assert.equal(p.utm_source,'search');
   assert.equal(p.utm_content,'test-return');
 });
+
+for (const [query, key, value] of [
+  ['?utm_content=novo-criativo','utm_content','novo-criativo'],
+  ['?utm_medium=email','utm_medium','email'],
+  ['?utm_term=novo-termo','utm_term','novo-termo']
+]) {
+  test('isolated '+key+' preserves previous source and campaign on return', async () => {
+    const p = await simulate(query,'parcial',{'ec_discovery_utm':JSON.stringify({
+      utm_source:'linkedin',utm_medium:'social',utm_campaign:'campanha-a',utm_content:'criativo-a',utm_term:'termo-a'
+    })});
+    assert.equal(p.utm_source,'linkedin');
+    assert.equal(p.utm_campaign,'campanha-a');
+    assert.equal(p[key],value);
+  });
+}
+test('invalid saved attribution does not discard fresh valid tags', async () => {
+  const p = await simulate('?utm_source=search&utm_campaign=novo','parcial',{'ec_discovery_utm':'{invalid'});
+  assert.equal(p.utm_source,'search');
+  assert.equal(p.utm_campaign,'novo');
+});
