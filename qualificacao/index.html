@@ -507,8 +507,8 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
   (function() {
     try {
       var p = new URLSearchParams(window.location.search);
-      var utm = { utm_source: p.get('utm_source') || '', utm_medium: p.get('utm_medium') || '', utm_campaign: p.get('utm_campaign') || '' };
-      if (utm.utm_source || utm.utm_campaign) localStorage.setItem('ec_discovery_utm', JSON.stringify(utm));
+      var utm = { utm_source: p.get('utm_source') || '', utm_medium: p.get('utm_medium') || '', utm_campaign: p.get('utm_campaign') || '', utm_content: p.get('utm_content') || '', utm_term: p.get('utm_term') || '' };
+      if (Object.values(utm).some(Boolean)) localStorage.setItem('ec_discovery_utm', JSON.stringify(utm));
       var ref = p.get('ref') || p.get('ref_code');
       if (!ref) {
         var m = window.location.pathname.match(/\/r\/([A-Za-z0-9_-]{1,50})/);
@@ -1355,6 +1355,8 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
           utm_source: utm.utm_source || 'enginecore',
           utm_medium: utm.utm_medium || 'social',
           utm_campaign: utm.utm_campaign || 'lancamento_enginecore',
+          utm_content: utm.utm_content || undefined,
+          utm_term: utm.utm_term || undefined,
           ref_code: refCode || undefined,
           observacao: status === 'parcial' ? 'JORNADA ENGINECORE PARCIAL' :
             'JORNADA ENGINECORE COMPLETA' +
