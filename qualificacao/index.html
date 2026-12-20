@@ -508,7 +508,18 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     try {
       var p = new URLSearchParams(window.location.search);
       var utm = { utm_source: p.get('utm_source') || '', utm_medium: p.get('utm_medium') || '', utm_campaign: p.get('utm_campaign') || '', utm_content: p.get('utm_content') || '', utm_term: p.get('utm_term') || '' };
-      if (Object.values(utm).some(Boolean)) localStorage.setItem('ec_discovery_utm', JSON.stringify(utm));
+      if (Object.values(utm).some(Boolean)) {
+        var previous = {};
+        try {
+          var saved = JSON.parse(localStorage.getItem('ec_discovery_utm') || '{}');
+          if (saved && typeof saved === 'object' && !Array.isArray(saved)) previous = saved;
+        } catch(e) {}
+        var next = {};
+        Object.keys(utm).forEach(function(key) {
+          next[key] = utm[key] || (typeof previous[key] === 'string' ? previous[key] : '');
+        });
+        localStorage.setItem('ec_discovery_utm', JSON.stringify(next));
+      }
       var ref = p.get('ref') || p.get('ref_code');
       if (!ref) {
         var m = window.location.pathname.match(/\/r\/([A-Za-z0-9_-]{1,50})/);
