@@ -9,7 +9,7 @@ const site = 'https://enginecore.app';
 const worker = 'https://mastercore-qualificacao-webhook.mastercore-group.workers.dev';
 const routes = [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]));
 const oldIds = ['hero', 'capacidades', 'processo', 'dashboard', 'modelos', 'diferenciais', 'primeiro-cliente', 'ecossistema'];
-const types = {html:'text/html; charset=utf-8', css:'text/css', js:'text/javascript', woff2:'font/woff2',
+const types = {txt: 'text/plain; charset=utf-8', html:'text/html; charset=utf-8', css:'text/css', js:'text/javascript', woff2:'font/woff2',
   webp:'image/webp', svg:'image/svg+xml', jpg:'image/jpeg', png:'image/png', vtt:'text/vtt', mp4:'video/mp4'};
 
 async function local(browser, options) {
@@ -198,7 +198,7 @@ async function journey(browser) {
 async function analytics(browser) {
   const id = 'G-Z3WTEG0YVK';
   const paths = [...routes.map(url => url.pathname), '/qualificacao/'];
-  assert.equal(new Set(paths).size, 10);
+  assert.equal(new Set(paths).size, 16);
   const {page, close} = await local(browser);
   const requests = [];
   await page.route('https://www.googletagmanager.com/gtag/js**', route => {
@@ -215,13 +215,13 @@ async function analytics(browser) {
     assert.deepEqual(configs, [id], pathname);
   }
   await close();
-  console.log('OK · GA4', id, 'em 10 páginas, uma carga e uma configuração por página');
+  console.log('OK · GA4', id, 'em 16 páginas, uma carga e uma configuração por página');
 }
 
 async function pages(browser) {
   const run = await local(browser, {javaScriptEnabled: false});
   const {page} = run;
-  assert.equal(routes.length, 9);
+  assert.equal(routes.length, 15);
   assert.ok(routes.every(u => u.origin === site && !u.pathname.includes('qualificacao')));
   await page.goto(site);
   for (const id of oldIds) assert.equal(await page.locator('#' + id).count(), 1);
@@ -231,7 +231,7 @@ async function pages(browser) {
   const graph = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent())['@graph'];
   const catalog = graph[0].hasOfferCatalog.itemListElement;
   for (const u of routes) {
-    if (u.pathname !== '/') {
+    if (u.pathname !== '/' && !u.pathname.startsWith('/guias/')) {
       assert.equal(await page.locator('a[href="' + u.pathname + '"]').count(), 1);
       assert.ok(catalog.some(s => s.url === u.href));
     }
@@ -241,9 +241,17 @@ async function pages(browser) {
     assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), u.href);
     assert.doesNotMatch(await page.locator('meta[name=robots]').getAttribute('content'), /noindex/);
     assert.ok(await page.locator('a[href*="/qualificacao/"]').count());
+    if (u.pathname.startsWith('/guias/')) {
+      assert.equal(await page.locator('h1').count(), 1);
+      assert.equal(await page.locator('meta[name="twitter:card"]').getAttribute('content'), 'summary_large_image');
+      const schemas = await page.locator('script[type="application/ld+json"]').allTextContents();
+      assert.ok(schemas.length);
+      for (const schema of schemas) JSON.parse(schema);
+      if (u.pathname !== '/guias/') assert.ok(await page.locator('a[href="/guias/"]').count());
+    }
   }
   await run.close();
-  console.log('OK · oito páginas, mapa, canônicos, âncoras, catálogo, mídia e navegação sem JS');
+  console.log('OK · oito serviços e seis rotas de guias, mapa, canônicos, âncoras, catálogo, mídia e navegação sem JS');
 }
 
 (async () => {

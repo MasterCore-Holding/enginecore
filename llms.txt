@@ -14,6 +14,15 @@
 - [Conteúdo e audiovisual com IA](https://enginecore.app/conteudo-audiovisual-ia/): roteiros, vídeos, carrosséis e versões para formatos diferentes, seguindo a identidade da marca.
 - [Agentes de IA para atendimento e vendas](https://enginecore.app/agentes-ia/): agentes que respondem com base nas informações aprovadas pela empresa e passam a conversa para uma pessoa quando preciso.
 
+## Guias
+
+- [Guias de marketing, SEO e IA](https://enginecore.app/guias/): índice dos guias da EngineCore.
+- [Como escolher uma agência de growth marketing no Brasil](https://enginecore.app/guias/como-escolher-agencia-growth-marketing/): critérios, comparação entre agência de growth, agência tradicional, consultoria e freelancer, e perguntas para fazer antes de contratar.
+- [Tráfego pago para empresas B2B](https://enginecore.app/guias/trafego-pago-b2b/): o que muda quando o cliente é uma empresa, canais, página de destino, passagem do contato para vendas e o que perguntar à agência.
+- [SEO e AEO: como aparecer no Google e no ChatGPT](https://enginecore.app/guias/seo-e-aeo-aparecer-no-google-e-chatgpt/): diferença entre SEO e AEO, checklist técnico e de conteúdo, llms.txt e limites (nenhuma posição ou citação é garantida).
+- [Conteúdo com IA em escala para várias redes sociais](https://enginecore.app/guias/conteudo-com-ia-em-escala-redes-sociais/): como partir de uma ideia aprovada e adaptar peças para cada rede, mantendo a identidade da marca e a aprovação antes de publicar.
+- [O que é uma agência autônoma de marketing operada por IA](https://enginecore.app/guias/agencia-autonoma-operada-por-ia/): o que é a EngineCore, o que os agentes de IA executam, o que o cliente aprova e as formas de contratar.
+
 ## Grupo
 
 - [MasterCore](https://mastercore.app/): holding da qual a EngineCore faz parte.
