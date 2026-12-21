@@ -60,18 +60,42 @@
         },
         {
           "@type": "Question",
-          "name": "Preciso começar com um piloto?",
+          "name": "O que é um agente de IA para atendimento?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Não. O piloto de 30 dias é opcional. Se quiser testar o serviço primeiro, combinamos entregas, prazo e preço antes de começar."
+            "text": "É um programa que responde às perguntas dos clientes com base nas informações aprovadas pela empresa. Você escolhe os assuntos que ele pode tratar. Quando precisa de ajuda, ele encaminha a conversa para a equipe."
           }
         },
         {
           "@type": "Question",
-          "name": "Posso combinar serviços?",
+          "name": "Qual a diferença entre agente de IA e chatbot?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim. Escolha a necessidade principal no diagnóstico. Na proposta, podemos combinar outras entregas, com escopo e preço definidos antes da contratação."
+            "text": "O chatbot de menu segue opções que alguém definiu antes da conversa. O agente interpreta perguntas escritas livremente. Mesmo quando entende a pergunta, ele só deve responder dentro dos limites que a empresa aprovou."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O agente pode responder no WhatsApp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, quando o WhatsApp faz parte das integrações contratadas. Você define quais dúvidas o agente pode responder nesse canal. Também combinamos quem recebe a conversa quando o assunto exige uma pessoa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que acontece quando o agente não sabe a resposta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ele passa a conversa para uma pessoa com o contexto do pedido. A equipe recebe a pergunta e as informações que o cliente já forneceu. Assim, quem assume pode conferir o que falta antes de responder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como o agente é testado antes de começar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Simulamos perguntas comuns e comparamos as respostas com as fontes aprovadas. Também testamos pedidos ambíguos e falhas de integração. Conferimos se o agente respeita os limites e se a equipe recebe o contexto ao assumir a conversa."
           }
         }
       ]
@@ -93,9 +117,61 @@
 <section><h2>O que a EngineCore faz</h2><div class="grid steps"><article><h3>Planejamento</h3><p>Selecionar fontes confiáveis e definir quais perguntas o agente pode responder.</p></article><article><h3>Produção</h3><p>Configurar os limites de atuação e a transferência para uma pessoa.</p></article><article><h3>Revisão</h3><p>Testar perguntas comuns, casos ambíguos e falhas de integração antes de ativar.</p></article></div><p>Você aprova o escopo, a verba e o que pode ser publicado ou ativado.</p></section>
 <section><h2>Como funciona na prática</h2><div class="panel"><b>Exemplo fictício</b><p>Uma distribuidora recebe dúvidas sobre compatibilidade de peças. O agente consulta o catálogo, pede o modelo do equipamento e transfere a conversa com contexto quando a especificação é insuficiente.</p></div></section>
 <section><h2>Três formas de contratar</h2><div class="grid steps"><article><h3>Simples · Projeto pontual</h3><p>Uma entrega definida por preço fixo, sem mensalidade.</p></article><article><h3>Médio · Operação contínua</h3><p>Um conjunto de entregas recorrentes por mensalidade fixa.</p></article><article><h3>Top · Base e desempenho</h3><p>Uma base fixa e uma parte variável sobre crescimento atribuível, quando houver uma forma de apuração acordada. A verba de mídia é separada.</p></article></div><p>O piloto de 30 dias é opcional. Você também pode começar diretamente pelo modelo escolhido.</p></section>
-<section><h2>Perguntas frequentes</h2><details><summary>O agente pode fechar pedidos sozinho?</summary><p>Isso depende das regras aprovadas e das integrações contratadas. Podemos limitar o agente a tirar dúvidas e preparar o atendimento, deixando preço, negociação e fechamento com a equipe.</p></details>
-<details><summary>Preciso começar com um piloto?</summary><p>Não. O piloto de 30 dias é opcional. Se quiser testar o serviço primeiro, combinamos entregas, prazo e preço antes de começar.</p></details>
-<details><summary>Posso combinar serviços?</summary><p>Sim. Escolha a necessidade principal no diagnóstico. Na proposta, podemos combinar outras entregas, com escopo e preço definidos antes da contratação.</p></details><div class="action"><a class="btn-core btn-core-primary" href="/qualificacao/?utm_source=seo&amp;utm_medium=organic&amp;utm_campaign=agentes-ia&amp;servico=agentes-ia">Avaliar meu marketing</a><small>Diagnóstico gratuito em cinco etapas · Piloto de 30 dias opcional</small></div></section>
+<section>
+<h2>O que é um agente de IA para atendimento e vendas</h2>
+<p>Um agente de inteligência artificial (IA) é um programa que conversa com clientes. Ele usa as informações que sua empresa aprovou para responder perguntas e passa a conversa para uma pessoa quando precisa de ajuda.</p>
+<p>Na distribuidora do exemplo fictício, saber o nome da peça pode ser insuficiente para confirmar a compatibilidade. O agente pode pedir o modelo do equipamento e consultar o catálogo. Se ainda faltar uma especificação, a equipe recebe a pergunta junto com o modelo informado e sabe o que precisa conferir.</p>
+</section>
+<section>
+<h2>Agente de IA ou chatbot de menu?</h2>
+<p>Um chatbot de menu apresenta caminhos para o cliente escolher. Ele pode bastar quando a pessoa reconhece facilmente o assunto entre as opções. Já um agente de IA para atendimento permite que o cliente escreva a dúvida com as próprias palavras.</p>
+<table>
+<caption>Como o cliente chega à resposta</caption>
+<thead><tr><th scope="col">Critério</th><th scope="col">Chatbot de menu</th><th scope="col">Agente de IA</th></tr></thead>
+<tbody>
+<tr><th scope="row">Como conversa</th><td data-label="Chatbot de menu">Oferece opções fixas</td><td data-label="Agente de IA">Recebe perguntas escritas livremente</td></tr>
+<tr><th scope="row">De onde tira a resposta</th><td data-label="Chatbot de menu">Do fluxo montado para cada opção</td><td data-label="Agente de IA">Das informações aprovadas pela empresa</td></tr>
+<tr><th scope="row">Quando trava</th><td data-label="Chatbot de menu">A opção que o cliente procura não existe</td><td data-label="Agente de IA">O assunto sai do permitido e o agente chama uma pessoa</td></tr>
+<tr><th scope="row">Uso comum</th><td data-label="Chatbot de menu">Escolher um assunto de atendimento</td><td data-label="Agente de IA">Tirar dúvidas sobre produtos e preparar a conversa com a equipe</td></tr>
+</tbody>
+</table>
+</section>
+<section>
+<h2>Quando faz sentido ter um agente de IA</h2>
+<p>Observe quais perguntas a equipe responde com frequência. Se os clientes perguntam a mesma coisa de jeitos diferentes e a resposta está em um catálogo organizado, você já tem material para avaliar o uso de um agente.</p>
+<p>Se quiser oferecer respostas fora do horário da equipe, defina quais dúvidas podem ser resolvidas nesse período. Combine também o que deve ficar registrado para a pessoa que vai retomar a conversa.</p>
+<p>Para usar um agente de IA no WhatsApp, pense em como a equipe vai encontrar a pergunta original. Um sistema de gestão de contatos (CRM) guarda o histórico. Veja como <a href="/automacao-whatsapp-crm/">organizar as conversas no CRM</a> e indicar quem continua o atendimento.</p>
+</section>
+<section>
+<h2>O que definir antes de colocar um agente no ar</h2>
+<p>Use as perguntas que a empresa quer atender para revisar os limites do agente com quem conhece os produtos e com quem recebe as transferências.</p>
+<ul>
+<li>Escolha as fontes confiáveis. Confira qual versão do catálogo está em uso e quem verifica se as informações continuam atuais.</li>
+<li>Liste os assuntos permitidos e separe as perguntas que devem ir direto para a equipe.</li>
+<li>Defina quais dados o agente pode pedir e para que precisa de cada informação.</li>
+<li>Combine quando transferir, quem recebe a conversa e quais detalhes devem acompanhar a pergunta.</li>
+<li>Registre o que o agente nunca pode fazer. Se a empresa não autoriza negociar preço, a negociação fica com uma pessoa.</li>
+<li>Teste perguntas comuns, dúvidas com mais de uma interpretação e falhas de integração. Confira o que chega a quem vai assumir.</li>
+</ul>
+</section>
+<section>
+<h2>Erros comuns</h2>
+<p>Deixar o agente responder além do que consta nas fontes aprovadas abre espaço para uma orientação sem confirmação. Um catálogo desatualizado também pode levar a uma resposta errada. Revise as informações antes de ampliar os assuntos permitidos.</p>
+<p>Testar só perguntas completas deixa de fora os casos em que falta um detalhe importante. Se ninguém definiu como transferir a conversa, o cliente pode acabar repetindo a dúvida para a equipe. Inclua a passagem para uma pessoa nos testes.</p>
+</section>
+<section>
+<h2>O que está no escopo e o que não prometemos</h2>
+<p>Você pode limitar o agente a tirar dúvidas e preparar o atendimento. A EngineCore configura as fontes, os limites e a transferência conforme o que você aprovar. Um agente de IA para vendas pode deixar preço, negociação e fechamento com sua equipe. Não prometemos vendas fechadas.</p>
+<p>Se o pedido também exige uma sequência de lembretes, consulte o serviço de <a href="/automacao-de-marketing/">automação de marketing</a>. Para conhecer a divisão de tarefas na agência, veja <a href="/guias/agencia-autonoma-operada-por-ia/">como a EngineCore usa agentes de IA</a>.</p>
+</section>
+<section><h2>Perguntas frequentes</h2>
+<details><summary>O agente pode fechar pedidos sozinho?</summary><p>Isso depende das regras aprovadas e das integrações contratadas. Podemos limitar o agente a tirar dúvidas e preparar o atendimento, deixando preço, negociação e fechamento com a equipe.</p></details>
+<details><summary>O que é um agente de IA para atendimento?</summary><p>É um programa que responde às perguntas dos clientes com base nas informações aprovadas pela empresa. Você escolhe os assuntos que ele pode tratar. Quando precisa de ajuda, ele encaminha a conversa para a equipe.</p></details>
+<details><summary>Qual a diferença entre agente de IA e chatbot?</summary><p>O chatbot de menu segue opções que alguém definiu antes da conversa. O agente interpreta perguntas escritas livremente. Mesmo quando entende a pergunta, ele só deve responder dentro dos limites que a empresa aprovou.</p></details>
+<details><summary>O agente pode responder no WhatsApp?</summary><p>Sim, quando o WhatsApp faz parte das integrações contratadas. Você define quais dúvidas o agente pode responder nesse canal. Também combinamos quem recebe a conversa quando o assunto exige uma pessoa.</p></details>
+<details><summary>O que acontece quando o agente não sabe a resposta?</summary><p>Ele passa a conversa para uma pessoa com o contexto do pedido. A equipe recebe a pergunta e as informações que o cliente já forneceu. Assim, quem assume pode conferir o que falta antes de responder.</p></details>
+<details><summary>Como o agente é testado antes de começar?</summary><p>Simulamos perguntas comuns e comparamos as respostas com as fontes aprovadas. Também testamos pedidos ambíguos e falhas de integração. Conferimos se o agente respeita os limites e se a equipe recebe o contexto ao assumir a conversa.</p></details>
+<div class="action"><a class="btn-core btn-core-primary" href="/qualificacao/?utm_source=seo&amp;utm_medium=organic&amp;utm_campaign=agentes-ia&amp;servico=agentes-ia">Avaliar meu marketing</a><small>Diagnóstico gratuito em cinco etapas · Piloto de 30 dias opcional</small></div></section>
 </main><footer><a class="brand" href="/"><img src="/assets/enginecore-logo.svg" width="166" height="32" style="width:min(166px, 40vw); height:auto; display:block" alt="EngineCore"></a><nav aria-label="Outros serviços"><a href="/agencia-de-growth-marketing/">Growth marketing</a>
 <a href="/agencia-de-trafego-pago/">Tráfego pago</a>
 <a href="/criacao-de-landing-page/">Landing pages</a>
