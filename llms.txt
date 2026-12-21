@@ -1,15 +1,18 @@
 # EngineCore
 
-> A EngineCore é a agência de growth e performance da MasterCore. Opera mídia paga, landing pages e automação de funil com relatório semanal auditável, que separa o que foi proposto do que foi aplicado. Começa pelo diagnóstico gratuito + piloto de 30 dias.
+> A EngineCore é uma agência autônoma de marketing operada por IA, do grupo MasterCore. Agentes de IA executam o trabalho que a empresa escolher, da criação de campanhas e do tráfego pago à busca no Google e no ChatGPT, e o cliente aprova o orçamento e o que vai ao ar. O diagnóstico é gratuito (cinco etapas) e o piloto de 30 dias é opcional. Há três formas de contratar: projeto pontual, operação contínua ou base fixa com parte variável.
 
 ## Páginas
 
-- [EngineCore — Agência de Growth e Performance](https://enginecore.app/): página inicial da EngineCore, agência de growth e performance da MasterCore; diagnóstico gratuito + piloto de 30 dias.
-- [Agência de Tráfego Pago com Relatório Auditável](https://enginecore.app/agencia-de-trafego-pago/): tráfego pago com foco em CAC e ROAS e relatório semanal Proposto ≠ Aplicado.
-- [Criação de Landing Page de Alta Conversão](https://enginecore.app/criacao-de-landing-page/): landing page rápida, mobile-first e medida no GA4, com testes registrados.
-- [Automação de WhatsApp com CRM](https://enginecore.app/automacao-whatsapp-crm/): o lead sai do formulário e chega ao vendedor com o histórico no funil.
-- [Agência de Growth Marketing Auditável](https://enginecore.app/agencia-de-growth-marketing/): mídia, landing page e automação de funil numa esteira só, com relatório Proposto ≠ Aplicado.
-- [Automação de Marketing de Ponta a Ponta](https://enginecore.app/automacao-de-marketing/): automação do lead ao CRM — captura, WhatsApp, e-mail e roteamento, com cada etapa auditável.
+- [EngineCore: Agência autônoma de marketing operada por IA](https://enginecore.app/): página inicial, com os oito serviços, como funciona a aprovação e os modelos de contratação.
+- [Growth marketing](https://enginecore.app/agencia-de-growth-marketing/): planejamento de campanhas; público, mensagem e papel de cada canal. O cliente contrata só o plano ou também a execução.
+- [Tráfego pago](https://enginecore.app/agencia-de-trafego-pago/): planejamento de campanha, criação de anúncios no Google e na Meta e configuração da mídia, com aprovação antes da ativação.
+- [Landing pages](https://enginecore.app/criacao-de-landing-page/): texto, design e página para apresentar uma oferta e receber pedidos pelo site ou WhatsApp.
+- [WhatsApp com CRM](https://enginecore.app/automacao-whatsapp-crm/): integração do WhatsApp ao CRM para registrar a origem do contato, distribuir conversas e definir o responsável.
+- [Automação de marketing](https://enginecore.app/automacao-de-marketing/): sequências de e-mail e acompanhamento dos contatos, com entrada, saída e responsável definidos.
+- [SEO e AEO](https://enginecore.app/seo-aeo/): conteúdo e acesso técnico para a marca ser encontrada no Google e entendida e citada por ferramentas de IA, como o ChatGPT. Sem garantia de posição ou citação.
+- [Conteúdo e audiovisual com IA](https://enginecore.app/conteudo-audiovisual-ia/): roteiros, vídeos, carrosséis e versões para formatos diferentes, seguindo a identidade da marca.
+- [Agentes de IA para atendimento e vendas](https://enginecore.app/agentes-ia/): agentes que respondem com base nas informações aprovadas pela empresa e passam a conversa para uma pessoa quando preciso.
 
 ## Grupo
 

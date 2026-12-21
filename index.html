@@ -29,12 +29,21 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://enginecore.app/#website",
+      "url": "https://enginecore.app/",
+      "name": "EngineCore",
+      "inLanguage": "pt-BR",
+      "publisher": {"@id": "https://enginecore.app/#agencia"}
+    },
+    {
       "@type": "Organization",
       "@id": "https://enginecore.app/#agencia",
       "name": "EngineCore",
       "url": "https://enginecore.app/",
       "logo": "https://enginecore.app/assets/enginecore-logo.svg",
       "description": "Agência autônoma de marketing operada por IA. As peças só vão ao ar com aprovação humana.",
+      "sameAs": ["https://www.instagram.com/enginecore.app/"],
       "parentOrganization": {
         "@type": "Organization",
         "name": "MasterCore",
