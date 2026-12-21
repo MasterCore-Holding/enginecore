@@ -1,0 +1,16 @@
+# EngineCore
+
+> A EngineCore é a agência de growth e performance da MasterCore. Opera mídia paga, landing pages e automação de funil com relatório semanal auditável, que separa o que foi proposto do que foi aplicado. Começa pelo diagnóstico gratuito + piloto de 30 dias.
+
+## Páginas
+
+- [EngineCore — Agência de Growth e Performance](https://enginecore.app/): página inicial da EngineCore, agência de growth e performance da MasterCore; diagnóstico gratuito + piloto de 30 dias.
+- [Agência de Tráfego Pago com Relatório Auditável](https://enginecore.app/agencia-de-trafego-pago/): tráfego pago com foco em CAC e ROAS e relatório semanal Proposto ≠ Aplicado.
+- [Criação de Landing Page de Alta Conversão](https://enginecore.app/criacao-de-landing-page/): landing page rápida, mobile-first e medida no GA4, com testes registrados.
+- [Automação de WhatsApp com CRM](https://enginecore.app/automacao-whatsapp-crm/): o lead sai do formulário e chega ao vendedor com o histórico no funil.
+- [Agência de Growth Marketing Auditável](https://enginecore.app/agencia-de-growth-marketing/): mídia, landing page e automação de funil numa esteira só, com relatório Proposto ≠ Aplicado.
+- [Automação de Marketing de Ponta a Ponta](https://enginecore.app/automacao-de-marketing/): automação do lead ao CRM — captura, WhatsApp, e-mail e roteamento, com cada etapa auditável.
+
+## Grupo
+
+- [MasterCore](https://mastercore.app/): holding da qual a EngineCore faz parte.
