@@ -195,6 +195,29 @@ async function journey(browser) {
   console.log('OK · 5 etapas, consentimento, origem, referência, parcial e completo simulados, /lander/');
 }
 
+async function analytics(browser) {
+  const id = 'G-Z3WTEG0YVK';
+  const paths = [...routes.map(url => url.pathname), '/qualificacao/'];
+  assert.equal(new Set(paths).size, 10);
+  const {page, close} = await local(browser);
+  const requests = [];
+  await page.route('https://www.googletagmanager.com/gtag/js**', route => {
+    requests.push(route.request().url());
+    return route.fulfill({contentType: 'application/javascript', body: ''});
+  });
+  for (const pathname of paths) {
+    requests.length = 0;
+    await page.goto(site + pathname);
+    assert.deepEqual(requests, ['https://www.googletagmanager.com/gtag/js?id=' + id], pathname);
+    assert.equal(await page.locator('head script[async][src*="googletagmanager.com/gtag/js"]').count(), 1, pathname);
+    const configs = await page.evaluate(() => window.dataLayer
+      .filter(entry => entry[0] === 'config').map(entry => entry[1]));
+    assert.deepEqual(configs, [id], pathname);
+  }
+  await close();
+  console.log('OK · GA4', id, 'em 10 páginas, uma carga e uma configuração por página');
+}
+
 async function pages(browser) {
   const run = await local(browser, {javaScriptEnabled: false});
   const {page} = run;
@@ -227,6 +250,7 @@ async function pages(browser) {
   const browser = await chromium.launch({channel: process.env.BROWSER_CHANNEL || 'msedge'});
   try {
     console.log('Navegador', browser.version());
+    await analytics(browser);
     await pages(browser);
     await journey(browser);
     for (const [w, h] of [[390, 844], [768, 1024], [1440, 900]]) await home(browser, w, h);
