@@ -238,6 +238,7 @@ async function pages(browser) {
   }
   for (const u of routes) {
     await page.goto(u.href);
+    assert.equal(await page.locator('footer a[href="/guias/"]').count(), 1, u.pathname);
     assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'), u.href);
     assert.doesNotMatch(await page.locator('meta[name=robots]').getAttribute('content'), /noindex/);
     assert.ok(await page.locator('a[href*="/qualificacao/"]').count());
