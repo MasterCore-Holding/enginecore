@@ -170,6 +170,17 @@ async function journey(browser) {
   await page.tap('#btnNext1');
   assert.ok(await page.locator('#inputLgpd:invalid').count());
   assert.equal(posts.length, 0);
+  const popup = page.waitForEvent('popup');
+  await page.tap('#lgpdInfo a[href="/privacidade/"]');
+  const policy = await popup;
+  await policy.waitForLoadState();
+  assert.equal(policy.url(), site + '/privacidade/');
+  assert.equal(await policy.locator('h1').innerText(), 'Política de Privacidade');
+  await audit(policy);
+  await policy.close();
+  assert.equal(await page.isChecked('#inputLgpd'), false);
+  const leads = () => page.evaluate(() => window.dataLayer
+    .filter(entry => entry[1] === 'generate_lead').map(entry => [...entry]));
   await page.check('#inputLgpd');
   await page.tap('#btnNext1');
   for (let i = 2; i <= 4; i++) {
@@ -177,8 +188,22 @@ async function journey(browser) {
     await page.tap('#btnNext' + i);
   }
   for (const id of ['Timeline', 'Budget']) await page.locator('#container' + id + ' .option-pill').first().tap();
-  await page.tap('#btnFinish');
+  assert.deepEqual(await leads(), []);
+  for (const status of [500, 200]) {
+    await page.route(worker + '/', route => route.request().method() === 'POST'
+      ? route.fulfill({status, json: {ok: false}, headers: {'access-control-allow-origin': site}})
+      : route.fallback());
+    await page.tap('#btnFinish');
+    await page.locator('#step5 .send-error').waitFor();
+    assert.deepEqual(await leads(), []);
+    await page.unroute(worker + '/');
+  }
+  await page.evaluate(() => {
+    document.querySelector('#btnFinish').click();
+    document.querySelector('#btnFinish').click();
+  });
   await page.locator('#stepResult').waitFor();
+  assert.deepEqual(await leads(), [['event', 'generate_lead', {origem: 'enginecore-qualificacao'}]]);
   assert.deepEqual(posts.map(p => p.status), ['parcial', 'completo']);
   for (const p of posts) {
     assert.equal(p.origem, 'EngineCore');
@@ -192,7 +217,7 @@ async function journey(browser) {
   await page.waitForURL(site + '/qualificacao/?utm_source=teste&ref_code=simulado#etapa');
   assert.equal(await page.locator('meta[name="robots"]').getAttribute('content'), 'noindex, follow');
   await run.close();
-  console.log('OK · 5 etapas, consentimento, origem, referência, parcial e completo simulados, /lander/');
+  console.log('OK · 5 etapas, política, consentimento, recusas, GA4 único, origem, referência, parcial e completo simulados, /lander/');
 }
 
 async function analytics(browser) {
