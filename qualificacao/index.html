@@ -601,10 +601,11 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
             <label for="inputWhats">WhatsApp corporativo <span style="color: #9CA3AF; font-weight: 400; font-size: 0.8rem;">(recomendado para envio do relatório)</span></label>
             <input type="tel" id="inputWhats" class="form-input" placeholder="(11) 99999-9999" autocomplete="tel">
           </div>
-          <label style="font-size: 0.9rem; line-height: 1.5;">
-            <input type="checkbox" id="inputLgpd" required style="accent-color: #00E5A0;">
-            Autorizo a EngineCore a usar meus dados para elaborar o diagnóstico e entrar em contato comigo sobre ele, conforme a LGPD. <span style="color: #00E5A0;">*</span>
-          </label>
+          <div style="font-size: 0.9rem; line-height: 1.5;">
+            <input type="checkbox" id="inputLgpd" aria-describedby="lgpdInfo" required style="accent-color: #00E5A0;">
+            <label for="inputLgpd">Autorizo a EngineCore a usar meus dados para elaborar o diagnóstico e entrar em contato comigo sobre ele, conforme a LGPD. <span style="color: #00E5A0;">*</span></label>
+            <div id="lgpdInfo">Ao avançar, seus dados de contato serão enviados. Consulte a <a href="/privacidade/" target="_blank" rel="noopener noreferrer" style="color: #00E5A0; text-decoration: underline;">Política de Privacidade</a> (nova aba).</div>
+          </div>
           <div id="step1Error" style="display: none; color: #F87171; font-size: 0.85rem; font-weight: 500;">
             ⚠️ Por favor, preencha os campos obrigatórios (Nome, Empresa e E-mail válido).
           </div>
@@ -1463,6 +1464,8 @@ Modelo de contratação
     return { modelTitle: modelTitle + (piloto ? ' | Interesse em piloto opcional de 30 dias' : ''), readinessLevel };
     }
 
+    let leadTracked = false;
+
     async function sendLeadToBackend(status, button, diagnostic) {
       const step = button.closest('section');
       const error = step.querySelector('.send-error');
@@ -1514,6 +1517,14 @@ Modelo de contratação
           const result = await response.json();
           if (result?.ok === false || result?.success === false || result?.error) {
             throw new Error('Envio recusado');
+          }
+        }
+        if (status === 'completo' && response.status === 200 && !leadTracked && typeof gtag === 'function') {
+          leadTracked = true;
+          try {
+            gtag('event', 'generate_lead', {origem: 'enginecore-qualificacao'});
+          } catch {
+            // Uma falha de medição não deve provocar reenvio do lead já aceito.
           }
         }
         label.textContent = original;
