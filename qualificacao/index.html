@@ -1512,14 +1512,13 @@ Modelo de contratação
           body: JSON.stringify(payload),
           signal: AbortSignal.timeout(15000)
         });
-        if (!response.ok) throw new Error('Falha no envio');
-        if (response.headers.get('content-type')?.includes('application/json')) {
-          const result = await response.json();
-          if (result?.ok === false || result?.success === false || result?.error) {
-            throw new Error('Envio recusado');
-          }
+        if (response.status !== 200) throw new Error('Falha no envio');
+        const result = await response.json();
+        if (result?.ok !== true || result.state !== 'confirmed' ||
+            typeof result.receipt_id !== 'string' || !result.receipt_id.trim()) {
+          throw new Error('Envio recusado');
         }
-        if (status === 'completo' && response.status === 200 && !leadTracked && typeof gtag === 'function') {
+        if (status === 'completo' && !leadTracked && typeof gtag === 'function') {
           leadTracked = true;
           try {
             gtag('event', 'generate_lead', {origem: 'enginecore-qualificacao'});
