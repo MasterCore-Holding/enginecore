@@ -7,6 +7,7 @@ const { chromium } = require('playwright');
 const read = file => fs.readFileSync(file, 'utf8');
 const site = 'https://enginecore.app';
 const worker = 'https://mastercore-qualificacao-webhook.mastercore-group.workers.dev';
+const confirmed = {ok: true, state: 'confirmed', receipt_id: '12345'};
 const routes = [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]));
 const oldIds = ['hero', 'capacidades', 'processo', 'dashboard', 'modelos', 'diferenciais', 'primeiro-cliente', 'ecossistema'];
 const types = {txt: 'text/plain; charset=utf-8', html:'text/html; charset=utf-8', css:'text/css', js:'text/javascript', woff2:'font/woff2',
@@ -20,7 +21,7 @@ async function local(browser, options) {
     const url = new URL(req.url());
     if (url.href === worker + '/' && ['OPTIONS', 'POST'].includes(req.method())) {
       if (req.method() === 'POST') posts.push(req.postDataJSON());
-      return route.fulfill({json: {ok: true}, headers: {
+      return route.fulfill({json: confirmed, headers: {
         'access-control-allow-origin': site,
         'access-control-allow-headers': 'content-type',
         'access-control-allow-methods': 'POST, OPTIONS'
@@ -189,13 +190,31 @@ async function journey(browser) {
   }
   for (const id of ['Timeline', 'Budget']) await page.locator('#container' + id + ' .option-pill').first().tap();
   assert.deepEqual(await leads(), []);
-  for (const status of [500, 200]) {
-    await page.route(worker + '/', route => route.request().method() === 'POST'
-      ? route.fulfill({status, json: {ok: false}, headers: {'access-control-allow-origin': site}})
-      : route.fallback());
+  for (const [status, json] of [
+    [200, {ok: true}],
+    [200, {ok: true, state: 'confirmed'}],
+    [200, {...confirmed, receipt_id: '  '}],
+    [200, {...confirmed, state: 'unverified'}],
+    [200, {...confirmed, ok: false}],
+    [202, confirmed],
+    [500, {ok: false}],
+    [502, {ok: false, state: 'unverified'}],
+    [503, {ok: false, state: 'unverified'}],
+    ['rede'],
+    ['timeout']
+  ]) {
+    await page.route(worker + '/', route => {
+      if (route.request().method() !== 'POST') return route.fallback();
+      if (status === 'rede') return route.abort();
+      if (status === 'timeout') return; // Sem resposta até o AbortSignal cancelar o envio.
+      return route.fulfill({status, json, headers: {'access-control-allow-origin': site}});
+    });
     await page.tap('#btnFinish');
-    await page.locator('#step5 .send-error').waitFor();
-    assert.deepEqual(await leads(), []);
+    await page.locator('#step5 .send-error:visible, #stepResult:visible').first().waitFor({timeout: 20000});
+    assert.deepEqual(await leads(), [], JSON.stringify([status, json]));
+    assert.ok(await page.isVisible('#step5 .send-error'));
+    assert.ok(await page.isEnabled('#btnFinish'));
+    assert.equal(await page.locator('#btnFinish span').textContent(), 'Tentar novamente');
     await page.unroute(worker + '/');
   }
   await page.evaluate(() => {
@@ -206,6 +225,7 @@ async function journey(browser) {
   assert.deepEqual(await leads(), [['event', 'generate_lead', {origem: 'enginecore-qualificacao'}]]);
   assert.deepEqual(posts.map(p => p.status), ['parcial', 'completo']);
   for (const p of posts) {
+    assert.equal(p.email, 'jornada@example.invalid');
     assert.equal(p.origem, 'EngineCore');
     assert.equal(p.lgpd, true);
     assert.equal(p.ref_code, 'simulado');
