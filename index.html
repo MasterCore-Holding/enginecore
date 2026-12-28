@@ -380,5 +380,44 @@
       <p role="status" hidden>O vídeo não abriu. <a download="EngineCore-Cidade.mp4">Baixar MP4</a> ou <button type="button">ler transcrição</button>.</p>
     </dialog>
   </template>
+  <script>
+    (() => {
+      const entrada = new URLSearchParams(location.search);
+      const campos = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid'];
+      const chave = 'ec_inbound_attribution';
+      const origem = new URLSearchParams();
+      for (const campo of campos) {
+        if (entrada.get(campo)) origem.set(campo, entrada.get(campo));
+      }
+      try {
+        if (origem.size) {
+          sessionStorage.setItem(chave, origem.toString());
+        } else {
+          const salva = new URLSearchParams(sessionStorage.getItem(chave) || '');
+          for (const campo of campos) {
+            if (salva.get(campo)) origem.set(campo, salva.get(campo));
+          }
+        }
+      } catch {
+        // Sem armazenamento, a atribuição da URL ainda vale nesta página.
+      }
+
+      for (const link of document.querySelectorAll('a[href^="/qualificacao/"]')) {
+        const url = new URL(link.href);
+        const params = url.searchParams;
+        if (origem.size) {
+          const cta = params.get('utm_campaign');
+          params.set('cta', cta);
+          if (cta.startsWith('pacote_')) params.set('modelo', cta);
+          for (const campo of campos) params.delete(campo);
+          for (const [campo, valor] of origem) params.set(campo, valor);
+        }
+        for (const campo of ['ref', 'ref_code']) {
+          if (entrada.get(campo)) params.set(campo, entrada.get(campo));
+        }
+        link.href = url.href;
+      }
+    })();
+  </script>
 </body>
 </html>
