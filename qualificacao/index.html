@@ -524,7 +524,23 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
       for (const campo of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid', 'fbclid']) {
         utm[campo] = p.get(campo) || '';
       }
-      if (Object.values(utm).some(Boolean)) localStorage.setItem('ec_discovery_utm', JSON.stringify(utm));
+      if (Object.values(utm).some(Boolean)) {
+        let salvo = {};
+        try {
+          salvo = JSON.parse(localStorage.getItem('ec_discovery_utm')) || {};
+        } catch (e) {
+          // Uma gravação inválida não deve impedir a captura da visita atual.
+        }
+        const completa = utm.utm_source && utm.utm_medium && utm.utm_campaign;
+        const novaOrigem = ['utm_source', 'utm_campaign', 'gclid', 'fbclid']
+          .some(campo => utm[campo] && utm[campo] !== salvo[campo]);
+        if (!completa && !novaOrigem) {
+          for (const campo of Object.keys(utm)) {
+            if (!utm[campo]) utm[campo] = salvo[campo] || '';
+          }
+        }
+        localStorage.setItem('ec_discovery_utm', JSON.stringify(utm));
+      }
       var ref = p.get('ref') || p.get('ref_code');
       if (!ref) {
         var m = window.location.pathname.match(/\/r\/([A-Za-z0-9_-]{1,50})/);
@@ -1514,6 +1530,8 @@ Modelo de contratação
           utm_source: utm.utm_source || 'enginecore',
           utm_medium: utm.utm_medium || 'social',
           utm_campaign: utm.utm_campaign || 'lancamento_enginecore',
+          utm_content: utm.utm_content || undefined,
+          utm_term: utm.utm_term || undefined,
           ref_code: refCode || undefined,
           observacao: status === 'parcial' ? 'JORNADA ENGINECORE PARCIAL' :
             'JORNADA ENGINECORE COMPLETA' +
