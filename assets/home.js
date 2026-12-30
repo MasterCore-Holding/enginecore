@@ -1,12 +1,3 @@
-// A qualificação existente lê estes parâmetros ao entrar na primeira etapa.
-const origem = new URLSearchParams(location.search);
-for (const link of document.querySelectorAll('a[href^="/qualificacao/"]')) {
-  const url = new URL(link.href);
-  for (const chave of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'ref', 'ref_code']) {
-    if (origem.get(chave)) url.searchParams.set(chave, origem.get(chave));
-  }
-  link.href = url.href;
-}
 document.querySelector('#currentYear').textContent = new Date().getFullYear();
 
 const menu = document.querySelector('.menu');
