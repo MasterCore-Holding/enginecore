@@ -3,7 +3,7 @@
 ## Estado atual (27/10/2026): ativos referenciados na raiz
 
 Os ativos usados pela landing estão na raiz do repositório, ao lado do HTML que os
-referencia: `logo-enginecore*.png/webp`, `favicon-*.png`, `apple-touch-icon.png`.
+referencia: `favicon.ico`, `favicon-*.png`, `apple-touch-icon.png`.
 
 Isso não é desorganização — é consequência da configuração de Pages (`source = main /
 raiz`). Os caminhos no HTML são relativos, então mover um ativo para `assets/` sem
