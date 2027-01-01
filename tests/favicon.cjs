@@ -36,15 +36,19 @@ for (const pagina of paginas) {
   for (const antigo of antigos) assert.ok(!html.includes(antigo), pagina + ' ' + antigo);
   const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1];
   assert.ok(head, pagina);
-  const icones = (head.match(/<link\b[^>]*>/gi) || []).filter(tag => tag.includes('rel="icon"'));
-  function verificar(href, ...atributos) {
-    const tags = icones.filter(tag => tag.includes(`href="${href}"`));
+  const links = head.match(/<link\b[^>]*>/gi) || [];
+  function verificar(rel, href, ...atributos) {
+    assert.ok(fs.existsSync(href.slice(1)), pagina + ' ' + href);
+    const tags = links.filter(tag => tag.includes(`rel="${rel}"`) && tag.includes(`href="${href}?v=20270101"`));
     assert.equal(tags.length, 1, pagina + ' ' + href);
     for (const atributo of atributos) assert.ok(tags[0].includes(atributo), pagina + ' ' + href);
   }
-  verificar('/assets/enginecore-simbolo.svg');
-  verificar('/favicon.ico', 'sizes="48x48"');
-  for (const n of pngs) verificar(`/favicon-${n}.png`, 'type="image/png"', `sizes="${n}x${n}"`);
+  verificar('icon', '/assets/enginecore-simbolo.svg', 'type="image/svg+xml"');
+  verificar('icon', '/favicon.ico', 'sizes="48x48"');
+  for (const n of pngs) verificar('icon', `/favicon-${n}.png`, 'type="image/png"', `sizes="${n}x${n}"`);
+  if (!['lander/index.html', 'privacidade/index.html'].includes(pagina)) {
+    verificar('apple-touch-icon', pagina === 'index.html' ? '/apple-touch-icon.png' : '/assets/enginecore-touch.png');
+  }
   if (pagina === 'qualificacao/index.html') {
     assert.match(head, /<meta property="og:image" content="https:\/\/enginecore\.app\/assets\/enginecore-campanha\.jpg"/);
   }
