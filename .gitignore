@@ -10,8 +10,20 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
+.dev.vars
 *.pem
 *.key
+*.p12
+*.pfx
+*secret*
+*credentials*
+secrets/
+
+# Dados e ferramentas locais
+*.sqlite
+*.db
+.wrangler/
+.base44/
 
 # Build
 dist/
@@ -26,6 +38,8 @@ out/
 Thumbs.db
 .idea/
 .vscode/
+.cursor/
+.codex/
 *.log
 
 # Temporários
