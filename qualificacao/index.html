@@ -35,7 +35,7 @@
   color-scheme: light dark;
   --accent: #2563eb;
   --accent-contrast: #ffffff;
-  --accent-text: color-mix(in srgb, var(--accent) 72%, #000);
+  --accent-text: #685580;
   --bg: #f8f9fb;
   --surface: #ffffff;
   --text: #14171f;
@@ -141,13 +141,13 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
 
   <style>
     :root {
-      --accent: #00E5A0;
+      --accent: #D1AAFF;
       --accent-secondary: #1B5FFF;
       --bg: #0D0D0F;
       --surface: #141416;
       --surface-elevated: #1B1B1F;
       --border: rgba(255, 255, 255, 0.1);
-      --border-focus: #00E5A0;
+      --border-focus: #D1AAFF;
       --text: #F3F4F6;
       --text-muted: #9CA3AF;
       --radius: 12px;
@@ -193,10 +193,10 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     .brand-logo-gem {
       width: 20px;
       height: 20px;
-      background: linear-gradient(135deg, #00E5A0, #1B5FFF);
+      background: linear-gradient(135deg, #D1AAFF, #1B5FFF);
       border-radius: 5px;
       display: inline-block;
-      box-shadow: 0 0 14px rgba(0, 229, 160, 0.45);
+      box-shadow: 0 0 14px rgba(209, 170, 255, 0.45);
     }
 
     /* Glow Ambient */
@@ -207,7 +207,7 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
       transform: translateX(-50%);
       width: min(650px, 100%);
       height: 380px;
-      background: radial-gradient(circle, rgba(0, 229, 160, 0.12) 0%, rgba(27, 95, 255, 0.08) 50%, rgba(13, 13, 15, 0) 75%);
+      background: radial-gradient(circle, rgba(209, 170, 255, 0.12) 0%, rgba(27, 95, 255, 0.08) 50%, rgba(13, 13, 15, 0) 75%);
       pointer-events: none;
       z-index: 0;
     }
@@ -242,10 +242,10 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
 
     .progress-fill {
       height: 100%;
-      background: linear-gradient(90deg, #1B5FFF, #00E5A0);
+      background: linear-gradient(90deg, #1B5FFF, #D1AAFF);
       border-radius: 999px;
       transition: width 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
-      box-shadow: 0 0 10px rgba(0, 229, 160, 0.5);
+      box-shadow: 0 0 10px rgba(209, 170, 255, 0.5);
     }
 
     /* Card Box */
@@ -261,8 +261,8 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     }
 
     .diagnostic-card:hover {
-      border-color: rgba(0, 229, 160, 0.25);
-      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.7), 0 0 25px rgba(0, 229, 160, 0.08);
+      border-color: rgba(209, 170, 255, 0.25);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.7), 0 0 25px rgba(209, 170, 255, 0.08);
     }
 
     /* Step transition animations */
@@ -301,15 +301,15 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     }
 
     .option-pill:hover {
-      border-color: rgba(0, 229, 160, 0.4);
+      border-color: rgba(209, 170, 255, 0.4);
       background: #1C1C22;
       transform: translateY(-1px);
     }
 
     .option-pill.selected {
-      border-color: #00E5A0;
-      background: rgba(0, 229, 160, 0.06);
-      box-shadow: 0 0 0 1px #00E5A0, 0 8px 20px rgba(0, 229, 160, 0.12);
+      border-color: #D1AAFF;
+      background: rgba(209, 170, 255, 0.06);
+      box-shadow: 0 0 0 1px #D1AAFF, 0 8px 20px rgba(209, 170, 255, 0.12);
     }
 
     .option-radio {
@@ -326,8 +326,8 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     }
 
     .option-pill.selected .option-radio {
-      border-color: #00E5A0;
-      background: #00E5A0;
+      border-color: #D1AAFF;
+      background: #D1AAFF;
     }
 
     .option-radio::after {
@@ -366,8 +366,8 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     }
 
     .form-input:focus {
-      border-color: #00E5A0;
-      box-shadow: 0 0 0 2px rgba(0, 229, 160, 0.2);
+      border-color: #D1AAFF;
+      box-shadow: 0 0 0 2px rgba(209, 170, 255, 0.2);
       background: #1C1C22;
     }
 
@@ -394,15 +394,15 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     }
 
     .btn-action-primary {
-      background: #00E5A0;
+      background: #D1AAFF;
       color: #092015;
-      box-shadow: 0 4px 18px rgba(0, 229, 160, 0.35);
+      box-shadow: 0 4px 18px rgba(209, 170, 255, 0.35);
     }
 
     .btn-action-primary:hover {
-      background: #00ffb2;
+      background: #e1ceff;
       transform: translateY(-2px);
-      box-shadow: 0 6px 24px rgba(0, 229, 160, 0.5);
+      box-shadow: 0 6px 24px rgba(209, 170, 255, 0.5);
     }
 
     .btn-action-secondary {
@@ -443,9 +443,9 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     }
 
     .badge-cyan {
-      background: rgba(0, 229, 160, 0.15);
-      color: #00E5A0;
-      border: 1px solid rgba(0, 229, 160, 0.4);
+      background: rgba(209, 170, 255, 0.15);
+      color: #D1AAFF;
+      border: 1px solid rgba(209, 170, 255, 0.4);
     }
 
     .badge-blue {
@@ -474,8 +474,8 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     }
 
     .readiness-pip.filled.high {
-      background: #00E5A0;
-      box-shadow: 0 0 8px rgba(0, 229, 160, 0.5);
+      background: #D1AAFF;
+      box-shadow: 0 0 8px rgba(209, 170, 255, 0.5);
     }
 
     .readiness-pip.filled.med {
@@ -495,15 +495,15 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
       padding: 0.75rem 0.9rem;
       border-radius: 10px;
       background: rgba(255, 255, 255, 0.03);
-      border-left: 3px solid #00E5A0;
+      border-left: 3px solid #D1AAFF;
       font-size: 0.9rem;
     }
 
     /* Helper utility classes */
-    .text-cyan { color: #00E5A0; }
+    .text-cyan { color: #D1AAFF; }
     .text-blue { color: #1B5FFF; }
   </style>
-<style>.option-pill:focus-visible{outline:3px solid #00e5a0;outline-offset:3px}.option-pill{overflow-wrap:anywhere}.step-view h2:focus{outline:none}</style>
+<style>.option-pill:focus-visible{outline:3px solid #D1AAFF;outline-offset:3px}.option-pill{overflow-wrap:anywhere}.step-view h2:focus{outline:none}</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z3WTEG0YVK"></script>
 <script>
@@ -515,7 +515,7 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
   <style>
     .footer-social { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; margin-block: 8px; }
     .footer-social a { display: grid; place-items: center; width: 40px; min-height: 44px; color: #e5e7eb; border-radius: 6px; }
-    .footer-social a:hover { color: #00e5a0; }
+    .footer-social a:hover { color: #D1AAFF; }
     .footer-social a:focus-visible { outline: 3px solid #fff; outline-offset: 1px; }
   </style>
 </head>
@@ -573,12 +573,12 @@ table.shell-table tbody tr:hover { background: color-mix(in srgb, var(--accent) 
     
     <!-- Hero (Shown only during the wizard steps) -->
     <div id="heroSection" style="text-align: center; margin-bottom: 1.5rem; position: relative; z-index: 2;">
-      <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(0, 229, 160, 0.1); border: 1px solid rgba(0, 229, 160, 0.3); padding: 0.35rem 0.9rem; border-radius: 999px; margin-bottom: 1rem;">
-        <span style="width: 8px; height: 8px; border-radius: 50%; background: #00E5A0; display: inline-block; box-shadow: 0 0 6px #00E5A0;"></span>
-        <span style="color: #00E5A0; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Diagnóstico Interativo</span>
+      <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(209, 170, 255, 0.1); border: 1px solid rgba(209, 170, 255, 0.3); padding: 0.35rem 0.9rem; border-radius: 999px; margin-bottom: 1rem;">
+        <span style="width: 8px; height: 8px; border-radius: 50%; background: #D1AAFF; display: inline-block; box-shadow: 0 0 6px #D1AAFF;"></span>
+        <span style="color: #D1AAFF; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Diagnóstico Interativo</span>
       </div>
       <h1 style="font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; line-height: 1.15; margin-bottom: 0.8rem; color: #FFFFFF;">
-        Diagnóstico de marketing <span style="color: #00E5A0;">EngineCore</span>
+        Diagnóstico de marketing <span style="color: #D1AAFF;">EngineCore</span>
       </h1>
       <p style="color: #9CA3AF; font-size: 1rem; max-width: 580px; margin: 0 auto 0.75rem auto; line-height: 1.5;">
 Em cinco etapas, escolha o trabalho que quer delegar e veja uma sugestão de como começar. Você pode contratar um serviço ou combinar vários.
@@ -592,7 +592,7 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
     <div id="progressContainer" class="wizard-progress-wrap">
       <div class="progress-info">
         <span id="stepCounterText">Etapa 1 de 5</span>
-        <span id="stepPercentText" style="color: #00E5A0;">20%</span>
+        <span id="stepPercentText" style="color: #D1AAFF;">20%</span>
       </div>
       <div class="progress-track">
         <div id="progressBar" class="progress-fill" style="width: 20%;"></div>
@@ -605,18 +605,18 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
       <!-- ETAPA 1: CONTATO -->
       <section id="step1" class="step-view active" aria-labelledby="step1Heading">
         <div style="margin-bottom: 1.6rem;">
-          <span style="color: #00E5A0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 1</span>
+          <span style="color: #D1AAFF; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 1</span>
           <h2 id="step1Heading" style="font-size: 1.45rem; font-weight: 700; margin-top: 0.25rem;">Quem é você e qual o seu negócio?</h2>
           <p style="color: #9CA3AF; font-size: 0.9rem; margin-top: 0.25rem;">Essas informações identificam seu diagnóstico personalizado.</p>
         </div>
 
         <form id="formContact" onsubmit="return false;" style="display: grid; gap: 1.1rem;">
           <div class="form-group">
-            <label for="inputNome">Seu nome <span style="color: #00E5A0;">*</span></label>
+            <label for="inputNome">Seu nome <span style="color: #D1AAFF;">*</span></label>
             <input type="text" id="inputNome" class="form-input" placeholder="Ex.: Lucas Moreira" required autocomplete="name">
           </div>
           <div class="form-group">
-            <label for="inputEmpresa">Nome da sua empresa ou projeto <span style="color: #00E5A0;">*</span></label>
+            <label for="inputEmpresa">Nome da sua empresa ou projeto <span style="color: #D1AAFF;">*</span></label>
             <input type="text" id="inputEmpresa" class="form-input" placeholder="Ex.: Nexus Tech" required>
           </div>
           <div class="form-group">
@@ -624,7 +624,7 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
             <input type="text" id="inputSiteInstagram" class="form-input" placeholder="https://suaempresa.com.br ou @suaempresa" autocomplete="url">
           </div>
           <div class="form-group">
-            <label for="inputEmail">Seu melhor e-mail de trabalho <span style="color: #00E5A0;">*</span></label>
+            <label for="inputEmail">Seu melhor e-mail de trabalho <span style="color: #D1AAFF;">*</span></label>
             <input type="email" id="inputEmail" class="form-input" placeholder="lucas@nexustech.com.br" required autocomplete="email">
           </div>
           <div class="form-group">
@@ -632,9 +632,9 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
             <input type="tel" id="inputWhats" class="form-input" placeholder="(11) 99999-9999" autocomplete="tel">
           </div>
           <div style="font-size: 0.9rem; line-height: 1.5;">
-            <input type="checkbox" id="inputLgpd" aria-describedby="lgpdInfo" required style="accent-color: #00E5A0;">
-            <label for="inputLgpd">Autorizo a EngineCore a usar meus dados para elaborar o diagnóstico e entrar em contato comigo sobre ele, conforme a LGPD. <span style="color: #00E5A0;">*</span></label>
-            <div id="lgpdInfo">Ao avançar, seus dados de contato serão enviados. Consulte a <a href="/privacidade/" target="_blank" rel="noopener noreferrer" style="color: #00E5A0; text-decoration: underline;">Política de Privacidade</a> (nova aba).</div>
+            <input type="checkbox" id="inputLgpd" aria-describedby="lgpdInfo" required style="accent-color: #D1AAFF;">
+            <label for="inputLgpd">Autorizo a EngineCore a usar meus dados para elaborar o diagnóstico e entrar em contato comigo sobre ele, conforme a LGPD. <span style="color: #D1AAFF;">*</span></label>
+            <div id="lgpdInfo">Ao avançar, seus dados de contato serão enviados. Consulte a <a href="/privacidade/" target="_blank" rel="noopener noreferrer" style="color: #D1AAFF; text-decoration: underline;">Política de Privacidade</a> (nova aba).</div>
           </div>
           <div id="step1Error" style="display: none; color: #F87171; font-size: 0.85rem; font-weight: 500;">
             ⚠️ Por favor, preencha os campos obrigatórios (Nome, Empresa e E-mail válido).
@@ -655,7 +655,7 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
       <!-- ETAPA 2: NECESSIDADE -->
       <section id="step2" class="step-view" aria-labelledby="step2Heading">
         <div style="margin-bottom: 1.5rem;">
-          <span style="color: #00E5A0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 2</span>
+          <span style="color: #D1AAFF; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 2</span>
           <h2 id="step2Heading" style="font-size: 1.45rem; font-weight: 700; margin-top: 0.25rem;">O que você quer delegar primeiro?</h2>
           <p style="color: #9CA3AF; font-size: 0.9rem; margin-top: 0.25rem;">Escolha a prioridade para o diagnóstico. Depois, podemos combinar outros serviços na proposta.</p>
         </div>
@@ -729,7 +729,7 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
       <!-- ETAPA 3: FASE ATUAL -->
       <section id="step3" class="step-view" aria-labelledby="step3Heading">
         <div style="margin-bottom: 1.5rem;">
-          <span style="color: #00E5A0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 3</span>
+          <span style="color: #D1AAFF; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 3</span>
           <h2 id="step3Heading" style="font-size: 1.45rem; font-weight: 700; margin-top: 0.25rem;">Como está sua operação hoje?</h2>
           <p style="color: #9CA3AF; font-size: 0.9rem; margin-top: 0.25rem;">Escolha a opção que mais se aproxima da situação de hoje.</p>
         </div>
@@ -787,7 +787,7 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
       <!-- ETAPA 4: MODELO DE TRABALHO -->
       <section id="step4" class="step-view" aria-labelledby="step4Heading">
         <div style="margin-bottom: 1.5rem;">
-          <span style="color: #00E5A0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 4</span>
+          <span style="color: #D1AAFF; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 4</span>
           <h2 id="step4Heading" style="font-size: 1.45rem; font-weight: 700; margin-top: 0.25rem;">Como você prefere trabalhar?</h2>
           <p style="color: #9CA3AF; font-size: 0.9rem; margin-top: 0.25rem;">Escolha um dos três modelos ou peça uma sugestão. O piloto é opcional.</p>
         </div>
@@ -828,7 +828,7 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
 
 
         </div>
-<label style="display:flex;gap:12px;align-items:baseline;margin:1.2rem 0"><input id="pilotoOpcional" type="checkbox" style="width:18px;height:18px;accent-color:#00e5a0"><span>Quero avaliar um piloto de 30 dias antes de contratar. <small>(opcional)</small></span></label>
+<label style="display:flex;gap:12px;align-items:baseline;margin:1.2rem 0"><input id="pilotoOpcional" type="checkbox" style="width:18px;height:18px;accent-color:#D1AAFF"><span>Quero avaliar um piloto de 30 dias antes de contratar. <small>(opcional)</small></span></label>
         <div id="step4Error" style="display: none; color: #F87171; font-size: 0.85rem; font-weight: 500; margin-top: 0.8rem;">
           ⚠️ Selecione o modelo de trabalho de sua preferência.
         </div>
@@ -848,7 +848,7 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
       <!-- ETAPA 5: PRAZO & INVESTIMENTO -->
       <section id="step5" class="step-view" aria-labelledby="step5Heading">
         <div style="margin-bottom: 1.5rem;">
-          <span style="color: #00E5A0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 5 de 5</span>
+          <span style="color: #D1AAFF; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;">Passo 5 de 5</span>
           <h2 id="step5Heading" style="font-size: 1.45rem; font-weight: 700; margin-top: 0.25rem;">Qual seu prazo e investimento inicial?</h2>
           <p style="color: #9CA3AF; font-size: 0.9rem; margin-top: 0.25rem;">Último passo para gerar o seu diagnóstico em tempo real.</p>
         </div>
@@ -856,7 +856,7 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
         <!-- Subseção A: Prazo -->
         <div style="margin-bottom: 1.5rem;">
           <label style="display: block; font-size: 0.9rem; font-weight: 600; color: #FFFFFF; margin-bottom: 0.6rem;">
-            Qual é a urgência para iniciar a execução? <span style="color: #00E5A0;">*</span>
+            Qual é a urgência para iniciar a execução? <span style="color: #D1AAFF;">*</span>
           </label>
           <div class="options-container" id="containerTimeline" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.6rem;">
             <div class="option-pill" data-value="Urgente (esta semana)" style="padding: 0.8rem 0.9rem;">
@@ -881,7 +881,7 @@ Gratuito · Sem compromisso · Piloto de 30 dias opcional
         <!-- Subseção B: Investimento -->
         <div style="margin-bottom: 1.5rem;">
           <label style="display: block; font-size: 0.9rem; font-weight: 600; color: #FFFFFF; margin-bottom: 0.6rem;">
-            Faixa estimada de investimento inicial: <span style="color: #00E5A0;">*</span>
+            Faixa estimada de investimento inicial: <span style="color: #D1AAFF;">*</span>
           </label>
           <div class="options-container" id="containerBudget" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.6rem;">
             <div class="option-pill" data-value="Até R$ 2 mil" style="padding: 0.8rem 0.9rem;">
@@ -973,15 +973,15 @@ Seu diagnóstico inicial está pronto.
           </div>
 
           <!-- Card Modelo Recomendado -->
-          <div style="background: #17171C; border: 1px solid rgba(0, 229, 160, 0.3); border-radius: 14px; padding: 1.25rem; position: relative; overflow: hidden;">
-            <div style="position: absolute; top: 0; right: 0; width: 60px; height: 60px; background: radial-gradient(circle, rgba(0,229,160,0.2) 0%, transparent 70%); pointer-events: none;"></div>
-            <div style="font-size: 0.75rem; text-transform: uppercase; color: #00E5A0; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 0.35rem;">
+          <div style="background: #17171C; border: 1px solid rgba(209, 170, 255, 0.3); border-radius: 14px; padding: 1.25rem; position: relative; overflow: hidden;">
+            <div style="position: absolute; top: 0; right: 0; width: 60px; height: 60px; background: radial-gradient(circle, rgba(209,170,255,0.2) 0%, transparent 70%); pointer-events: none;"></div>
+            <div style="font-size: 0.75rem; text-transform: uppercase; color: #D1AAFF; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 0.35rem;">
               Modelo Recomendado
             </div>
             <div id="resModelTitle" style="font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; font-weight: 700; color: #FFFFFF; margin-bottom: 0.35rem;">
 Modelo de contratação
             </div>
-            <div id="resModelQuote" style="font-size: 0.85rem; color: #00E5A0; font-weight: 500; margin-bottom: 0.45rem; font-style: italic;">
+            <div id="resModelQuote" style="font-size: 0.85rem; color: #D1AAFF; font-weight: 500; margin-bottom: 0.45rem; font-style: italic;">
 
             </div>
             <div id="resModelDesc" style="font-size: 0.82rem; color: #9CA3AF; line-height: 1.4;">
@@ -991,8 +991,8 @@ Modelo de contratação
         </div>
 
         <!-- Box: Caminho Concreto em 30 Dias -->
-        <div style="background: linear-gradient(135deg, rgba(27, 95, 255, 0.12), rgba(0, 229, 160, 0.08)); border: 1px solid rgba(0, 229, 160, 0.25); border-radius: 14px; padding: 1.25rem 1.4rem; margin-bottom: 1.5rem;">
-          <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; font-weight: 700; color: #00E5A0; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.4rem;">
+        <div style="background: linear-gradient(135deg, rgba(27, 95, 255, 0.12), rgba(209, 170, 255, 0.08)); border: 1px solid rgba(209, 170, 255, 0.25); border-radius: 14px; padding: 1.25rem 1.4rem; margin-bottom: 1.5rem;">
+          <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; font-weight: 700; color: #D1AAFF; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.4rem;">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
 <span>Primeira entrega sugerida</span>
           </div>
@@ -1501,7 +1501,7 @@ Modelo de contratação
       const signalsListEl = document.getElementById('resSignalsList');
       signalsListEl.innerHTML = signals.map(sig => `
         <div class="signal-item">
-          <span style="color: #00E5A0; font-weight: bold; flex-shrink: 0;">✦</span>
+          <span style="color: #D1AAFF; font-weight: bold; flex-shrink: 0;">✦</span>
           <span style="color: #E5E7EB; line-height: 1.45;">${sig}</span>
         </div>
       `).join('');

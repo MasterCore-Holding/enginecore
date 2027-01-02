@@ -1,12 +1,12 @@
 :root {
-  --accent: #00E5A0;
+  --accent: #D1AAFF;
   --accent-secondary: #1B5FFF;
   --accent-contrast: #061510;
   --bg: #0D0D0F;
   --surface: #141419;
   --surface-glass: rgba(20, 20, 25, 0.72);
   --border: rgba(255, 255, 255, 0.08);
-  --border-accent: rgba(0, 229, 160, 0.28);
+  --border-accent: rgba(209, 170, 255, 0.28);
   --text: #F3F4F6;
   --text-muted: #9CA3AF;
   --font-display: 'Space Grotesk', system-ui, sans-serif;
@@ -29,13 +29,14 @@
 .btn-core-primary {
   background: var(--accent);
   color: var(--accent-contrast);
-  box-shadow: 0 4px 18px rgba(0, 229, 160, 0.28);
+  box-shadow: 0 4px 18px rgba(209, 170, 255, 0.28);
 }
 
 .btn-core-primary:hover {
-  background: #0fffb5;
+  color: var(--accent-contrast);
+  background: #e1ceff;
   transform: translateY(-1px);
-  box-shadow: 0 6px 24px rgba(0, 229, 160, 0.4);
+  box-shadow: 0 6px 24px rgba(209, 170, 255, 0.4);
 }
 
 
@@ -43,7 +44,7 @@
 body {
   margin: 0;
   color: #c5c9d2;
-  background: radial-gradient(ellipse 60rem 38rem at 80% 0, #07362b77, transparent), var(--bg);
+  background: radial-gradient(ellipse 60rem 38rem at 80% 0, #29253177, transparent), var(--bg);
   font: 400 1rem/1.7 var(--font-body);
   overflow-wrap: anywhere;
 }
@@ -108,7 +109,7 @@ table { width: 100%; border-spacing: 0; text-align: left; }
 caption { text-align: left; padding-bottom: .7rem; }
 th, td { padding: 1rem; vertical-align: top; }
 td { border-top: 1px solid var(--border); }
-.panel { background: linear-gradient(120deg, #00e5a010, #1b5fff10); border-color: var(--border-accent); }
+.panel { background: linear-gradient(120deg, #d1aaff10, #1b5fff10); border-color: var(--border-accent); }
 details { border-bottom: 1px solid var(--border); padding: 1.2rem 0; }
 summary { font-size: 1.15rem; font-weight: 600; cursor: pointer; }
 summary::marker { color: var(--accent); }
