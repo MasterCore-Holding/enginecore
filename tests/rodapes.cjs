@@ -32,6 +32,7 @@ for (const file of ['index.html', 'qualificacao/index.html']) {
     assert.equal(visibleText(icon), '', label);
   });
   if (file === 'index.html') {
+    assert.match(visibleText(footer), /©\s+2027\b/, file);
     const nav = footer.match(/<nav aria-label="Rodapé">([\s\S]*?)<\/nav>/)?.[1];
     assert.ok(nav, file);
     assert.doesNotMatch(visibleText(nav), /instagram/i);
