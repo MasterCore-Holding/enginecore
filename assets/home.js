@@ -1,5 +1,3 @@
-document.querySelector('#currentYear').textContent = new Date().getFullYear();
-
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('#navegacao');
 const compacto = matchMedia('(max-width: 58rem)');
