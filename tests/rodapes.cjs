@@ -44,6 +44,7 @@ for (const file of globSync('**/*.html', { exclude: ['node_modules/**'] })) {
   if (file === 'index.html') {
     const nav = footer.match(/<nav aria-label="Rodapé">([\s\S]*?)<\/nav>/)?.[1];
     assert.ok(nav, file);
+    assert.ok(footer.includes('<a href="mailto:contato@enginecore.app">contato@enginecore.app</a>'), file);
     assert.doesNotMatch(visibleText(nav), /instagram/i);
   } else {
     assert.doesNotMatch(visibleText(footer).replace(copyright, ''), /enginecore\.app\/qualificacao|@enginecore\.app|·/i);
